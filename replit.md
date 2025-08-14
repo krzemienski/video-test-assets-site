@@ -5,6 +5,7 @@ This is a video test assets portal - a developer-focused web application that pr
 # User Preferences
 
 Preferred communication style: Simple, everyday language.
+Default theme: Dark mode by default (changed from system preference to always start in dark mode).
 
 # System Architecture
 
