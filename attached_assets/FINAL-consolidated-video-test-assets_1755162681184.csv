@@ -1,0 +1,1101 @@
+URL,Category,Format/Protocol,Notes
+https://download.opencontent.netflix.com/SolLevante/imf/SolLevante_IMF_DolbyVision_PQP3D65_UHD_24fps/SolLevante_IMF_PQP3D65_UHD.mxf,1,Netflix Open Content,Sol Levante
+https://ftp.hhi.fraunhofer.de/HDR/Berlin/BodeMuseum_PQ_60fps_8k_10b.yuv,10,Fraunhofer HHI,BodeMuseum (HDR)
+https://fb360video.fb.com/assets/samples/video/HD_Carousel_4096.mp4,100,Facebook 360 Samples,Facebook 360 “HD Carousel”
+https://ftp.hhi.fraunhofer.de/HDR/Berlin/NeptuneFountain2_PQ_60fps_8k_10b.yuv,11,Fraunhofer HHI,NeptuneFountain2 (HDR)
+https://ftp.hhi.fraunhofer.de/HDR/Berlin/NeptuneFountain3_PQ_60fps_8k_10b.yuv,12,Fraunhofer HHI,NeptuneFountain3 (HDR)
+https://ftp.hhi.fraunhofer.de/HDR/Berlin/OberbaumSpree_PQ_60fps_8k_10b.yuv,13,Fraunhofer HHI,OberbaumSpree (HDR)
+https://ftp.hhi.fraunhofer.de/HDR/Berlin/QuadrigaTree_PQ_60fps_8k_10b.yuv,14,Fraunhofer HHI,QuadrigaTree (HDR)
+https://ftp.hhi.fraunhofer.de/HDR/Berlin/SubwayTree_PQ_60fps_8k_10b.yuv,15,Fraunhofer HHI,SubwayTree (HDR)
+https://ftp.hhi.fraunhofer.de/HDR/Berlin/TiergartenParkway_PQ_60fps_8k_10b.yuv,16,Fraunhofer HHI,TiergartenParkway (HDR)
+https://ftp.hhi.fraunhofer.de/SDR/Berlin/BodeMuseum_60fps_8k_10b.yuv,17,Fraunhofer HHI,BodeMuseum (SDR)
+https://ftp.hhi.fraunhofer.de/SDR/Berlin/NeptuneFountain2_60fps_8k_10b.yuv,18,Fraunhofer HHI,NeptuneFountain2 (SDR)
+https://ftp.hhi.fraunhofer.de/SDR/Berlin/NeptuneFountain3_60fps_8k_10b.yuv,19,Fraunhofer HHI,NeptuneFountain3 (SDR)
+https://download.opencontent.netflix.com/Nocturne/imf/Nocturne_IMF_DolbyVision_PQP3D65_UHD_120fps/Nocturne_UHD_120fps.mxf,2,Netflix Open Content,Nocturne (120 fps master)
+https://ftp.hhi.fraunhofer.de/SDR/Berlin/OberbaumSpree_60fps_8k_10b.yuv,20,Fraunhofer HHI,OberbaumSpree (SDR)
+https://20bn.com/datasets/jester,20BN-Jester,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 148K videos",Hand gestures
+https://ftp.hhi.fraunhofer.de/SDR/Berlin/QuadrigaTree_60fps_8k_10b.yuv,21,Fraunhofer HHI,QuadrigaTree (SDR)
+https://ftp.hhi.fraunhofer.de/SDR/Berlin/SubwayTree_60fps_8k_10b.yuv,22,Fraunhofer HHI,SubwayTree (SDR)
+https://ftp.hhi.fraunhofer.de/SDR/Berlin/TiergartenParkway_60fps_8k_10b.yuv,23,Fraunhofer HHI,TiergartenParkway (SDR)
+https://ultravideo.fi/#testclip_beauty,24,UVG 4K,Beauty
+https://ultravideo.fi/#testclip_bosphorus,25,UVG 4K,Bosphorus
+https://ultravideo.fi/#testclip_honeybee,26,UVG 4K,HoneyBee
+https://ultravideo.fi/#testclip_jockey,27,UVG 4K,Jockey
+https://ultravideo.fi/#testclip_readysetgo,28,UVG 4K,ReadySetGo
+https://ultravideo.fi/#testclip_shakendry,29,UVG 4K,ShakeNDry
+https://download.opencontent.netflix.com/Nocturne/imf/Nocturne_IMF_DolbyVision_PQP3D65_UHD_60fps/Nocturne_UHD_60fps.mxf,3,Netflix Open Content,Nocturne (60 fps master)
+https://ultravideo.fi/#testclip_yachtride,30,UVG 4K,YachtRide
+https://ultravideo.fi/#testclip_cityalley,31,UVG 4K,CityAlley
+https://ultravideo.fi/#testclip_flowerfocus,32,UVG 4K,FlowerFocus
+https://ultravideo.fi/#testclip_flowerkids,33,UVG 4K,FlowerKids
+https://ultravideo.fi/#testclip_flowerpan,34,UVG 4K,FlowerPan
+https://ultravideo.fi/#testclip_lips,35,UVG 4K,Lips
+https://ultravideo.fi/#testclip_racenight,36,UVG 4K,RaceNight
+https://ultravideo.fi/#testclip_riverbank,37,UVG 4K,RiverBank
+https://ultravideo.fi/#testclip_sunbath,38,UVG 4K,SunBath
+https://ultravideo.fi/#testclip_twilight,39,UVG 4K,Twilight
+3D archives,3D Test Set,Side-by-side,Stereoscopic
+https://virtualhumans.mpi-inf.mpg.de/3DPW/,3DPW Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 60 videos",3D pose in wild
+https://download.opencontent.netflix.com/Meridian/4K_HFR_HDR10/Meridian_PQ_P3_UHD_59.94fps.mp4,4,Netflix Open Content,Meridian
+https://4kmedia.org/lifting-off-cablelabs-4k-demo/,40,CableLabs 4K,Lifting Off
+https://4kmedia.org/seconds-that-count-cablelabs-4k-demo/,41,CableLabs 4K,Seconds That Count
+https://4kmedia.org/unspoken-friend-cablelabs-4k-demo/,42,CableLabs 4K,Unspoken Friend
+https://4kmedia.org/indoor-soccer-cablelabs-4k-demo/,43,CableLabs 4K,Indoor Soccer
+https://4kmedia.org/skateboarding-cablelabs-4k-demo/,44,CableLabs 4K,Skateboarding
+https://4kmedia.org/eldorado-cablelabs-4k-demo/,45,CableLabs 4K,Eldorado
+https://4kmedia.org/moment-of-intensity-cablelabs-4k-demo-60fps/,46,CableLabs 4K,Moment of Intensity (60 fps)
+https://4kmedia.org/ancient-thought-cablelabs-4k-demo/,47,CableLabs 4K,Ancient Thought
+https://4kmedia.org/life-untouched-cablelabs-4k-hdr-demo/,48,CableLabs 4K,Life Untouched (HDR)
+https://download.elecard.com/videos/4kp60/AVS3_SiberianInstitute_4kp60.mp4,49,Elecard,Siberian Institute
+https://4kmedia.org,4K Media Set,Various HDR,50+ UHD demos
+https://www.4seasons-dataset.com/,4Seasons Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 10, Format: MP4, 350km",Multi-season driving
+https://download.opencontent.netflix.com/CosmosLaundromat/4K_HDR10/CosmosLaundromat_PQ_P3_UHD_24fps.mp4,5,Netflix Open Content,Cosmos Laundromat (HDR re‑grade)
+https://download.elecard.com/videos/4kp60/VVC_NovosobornayaSquare_4kp60.mp4,50,Elecard,Novosobornaya Sq.
+https://cvip.computing.dundee.ac.uk/datasets/foodpreparation/50salads/,50Salads Dataset,"Resolution: 640x480, Codec: MJPEG, FPS: 30, Format: AVI, RGB-D",Fine-grained actions
+https://download.elecard.com/videos/4kp60/AV1_CityHall_4kp60.webm,51,Elecard,City Hall
+https://download.elecard.com/videos/4kp60/VP9_UshaikaRiver_4kp60.webm,52,Elecard,Ushaika River
+https://download.elecard.com/videos/4kp60/HEVC_TomskUniversity_4kp60.mp4,53,Elecard,Tomsk University
+https://download.elecard.com/videos/4kp60/AVC_TomskTheater_4kp60.mp4,54,Elecard,Tomsk Theater
+https://download.elecard.com/videos/1080p60/MPEG2_WoodenArch_1080p60.ts,55,Elecard,Wooden Architecture Museum
+https://4kmedia.org/lg-chess-hdr-demo/,56,LG Demo,LG Chess (HDR10)
+https://4kmedia.org/lg-dolby-vision-demonstration/,57,LG Demo,LG Dolby Vision (LG OLED)
+https://4kmedia.org/lg-cymatic-jazz-hlg-demo/,58,LG Demo,LG Cymatic Jazz (HLG)
+https://4kmedia.org/lg-new-york-city-hdr-demo/,59,LG Demo,LG New York City (HDR10)
+https://download.opencontent.netflix.com/Chimera/4K_HFR_HDR10/Chimera_PQ_P3_UHD_59.94fps.mp4,6,Netflix Open Content,Chimera (4K HDR)
+https://4kmedia.org/samsung-chasing-the-light-hdr-demo/,60,Samsung Demo,Samsung Chasing the Light
+https://4kmedia.org/samsung-travel-with-my-pet-hdr-demo/,61,Samsung Demo,Samsung Travel With My Pet
+https://4kmedia.org/sony-camping-nature-hdr-demo/,62,Sony Demo,Sony Camping Nature
+https://4kmedia.org/sony-whale-nature-hdr-demo/,63,Sony Demo,Sony Whale Tonga
+https://4kmedia.org/canal4k-demo-trailer/,64,Canal+ Demo,Canal+ 4K Trailer
+https://downloads.bbc.co.uk/rd/pubs/uhd_testcard/UHD_TESTCARD_HLG_HEVC.mp4,65,BBC R&D,BBC UHD Testcard (HLG)
+https://4kdownload.nasa.gov/the_curvature_4k.mp4,66,NASA/ESA,NASA “The Curvature” 4K
+https://jell.yfish.us/media/jellyfish-3-mbps-h264-hd.mp4,67,Jellyfish Bitrate,Jellyfish 1080p @ 3 Mb/s
+https://jell.yfish.us/media/jellyfish-400-mbps-4k-uhd-h265.mkv,68,Jellyfish Bitrate,Jellyfish 4K @ 400 Mb/s
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/non_vbr_vod.m3u8,69,Apple Dev,Apple HLS “Bipbop” 16:9
+https://download.opencontent.netflix.com/ElFuente/yuv10bit/ElFuente-Boat_UHD_60fps_420_10bit.y4m,7,Netflix Open Content,El Fuente – Boat
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_4x3/non_vbr_vod.m3u8,70,Apple Dev,Apple HLS “Bipbop” 4:3
+https://media.xiph.org/mango/tears_of_steel_1080p.webm,71,Blender Studio,Big Buck Bunny (1080p)
+https://cdn.blender.org/download/video/Elephants_Dream_HD_720p.mp4,72,Blender Studio,Elephants Dream (1080p)
+https://media.xiph.org/sintel/sintel-1080p.mp4,73,Blender Studio,Sintel (1080p)
+https://media.xiph.org/tearsofsteel/tearsofsteel_4k.mp4,74,Blender Studio,Tears of Steel (4K)
+https://download.blender.org/demo/movies/Spring_4K.mp4,75,Blender Studio,Spring (4K)
+https://media.xiph.org/video/derf/y4m/CrowdRun_2160p50.y4m,76,SVT Sequences,Crowd Run (4:4:4)
+https://media.xiph.org/video/derf/y4m/DucksTakeOff_2160p50.y4m,77,SVT Sequences,Ducks Take Off (4:4:4)
+https://media.xiph.org/video/derf/y4m/InToTree_2160p50.y4m,78,SVT Sequences,In_to_tree (4:4:4)
+https://media.xiph.org/video/derf/y4m/OldTownCross_2160p50.y4m,79,SVT Sequences,Old Town Cross (4:4:4)
+https://download.opencontent.netflix.com/ElFuente/yuv10bit/ElFuente-FoodMarket_UHD_60fps_420_10bit.y4m,8,Netflix Open Content,El Fuente – Food Market
+https://media.xiph.org/video/derf/y4m/ParkJoy_2160p50.y4m,80,SVT Sequences,Park Joy (4:4:4)
+https://media.xiph.org/video/derf/y4m/akiyo_qcif.y4m,81,Xiph/Derf,Akiyo (QCIF)
+https://media.xiph.org/video/derf/y4m/bus_cif.y4m,82,Xiph/Derf,Bus (CIF)
+https://media.xiph.org/video/derf/y4m/city_4cif60.y4m,83,Xiph/Derf,City (4CIF 60 Hz)
+https://media.xiph.org/video/derf/y4m/coastguard_cif.y4m,84,Xiph/Derf,Coastguard (CIF)
+https://media.xiph.org/video/derf/y4m/crew_4cif60.y4m,85,Xiph/Derf,Crew (4CIF 60 Hz)
+https://ultravideo.cs.tut.fi/video/PedestrianArea_1080p25.yuv,86,TUT Sequences,Pedestrian Area
+https://ultravideo.cs.tut.fi/video/Sunflower_1080p25.yuv,87,TUT Sequences,Sunflower
+https://media.xiph.org/video/derf/y4m/station2_1080p25.y4m,88,SVT (2006),Station2
+https://ultravideo.cs.tut.fi/video/RushHour_1080p30.yuv,89,TUT Sequences,Rush Hour
+8K collections,8K Stress Test,7680×4320 HDR,Maximum quality
+https://download.opencontent.netflix.com/Sparks/imf/Sparks_IMF_DolbyVision_PQP3D65_UHD_59.94fps/Sparks_UHD.mxf,9,Netflix Open Content,Sparks
+https://ultravideo.cs.tut.fi/video/Tractor_1080p25.yuv,90,TUT Sequences,Tractor
+https://downloads.red.com/sample_r3d/VRaptor8K_60fps.R3D,91,RED Sample R3D,RED V‑Raptor 8K
+https://4kmedia.org/dolby-amaze-dolby-vision-uhd-demo/,92,Dolby Demo,Dolby “Amaze” UHD
+https://4kmedia.org/dolby-audiosphere-dolby-vision-uhd-demo/,93,Dolby Demo,Dolby “Audiosphere” UHD
+https://www8.nhk.or.jp/nhk8k/sample/Louvre8K_PQ_60fps.ts,94,NHK 8K Sample,NHK Louvre 8K PQ
+https://www8.nhk.or.jp/nhk8k/sample/TokyoSky8K_PQ_60fps.ts,95,NHK 8K Sample,NHK Tokyo Skyline 8K
+https://demo.harmonicinc.com/8k_samples/Tahoe_8k60_HEVC.mp4,96,Harmonic,Harmonic Tahoe 8K
+https://demo.harmonicinc.com/4k_samples/CostaRica_4k60_HDR10.mp4,97,Harmonic,Harmonic Costa Rica 4K HDR
+https://4kmedia.org/iceland-landscape-lg-demo/,98,LG Demo,LG Iceland Landscape
+https://downloads.bbc.co.uk/rd/uhd/planet_earth_iguanas_4k_hlg_hevc.mp4,99,BBC UHD,BBC Planet Earth II “Iguanas” 4K
+https://www.a2d2.audi/a2d2/en.html,A2D2 Dataset,"Resolution: 1920x1208, Codec: PNG sequences, FPS: 10, Format: Images, 40K frames",Audi driving
+https://www.kaggle.com/aalborguniversity/aau-rainsnow,AAU RainSnow,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, 22 videos",Weather conditions
+ABC technical archives,ABC HD Pattern,"1920×1080, 50Hz",Australian broadcast test pattern
+https://acdc.vision.ee.ethz.ch/,ACDC Dataset,"Resolution: 1920x1080, Codec: PNG sequences, FPS: 10, Format: Images, 4K frames",Adverse conditions
+https://www.cv-foundation.org/openaccess/content_cvpr_2013/papers/Ni_RGBD-HuDaAct_A_Color-Depth_2013_CVPR_paper.pdf,ACT4² Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: AVI, RGB-D",Coupled action dataset
+DC Rainmaker samples,Action 4 Night,"4K, 30fps, 1/1.3"" sensor",Low light performance
+https://cs.stanford.edu/people/ranjaykrishna/densevid/,ActivityNet Captions,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 20K videos",Dense video captioning
+http://activity-net.org/,ActivityNet Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 200 classes",Temporal activity tests
+https://www.csee.umbc.edu/~hpirsiav/papers/ADLdataset/,ADL Dataset,"Resolution: 1280x960, Codec: H.264/AVC, FPS: 30, Format: MP4, First-person",Daily living
+https://test-streams.mux.dev/ad-insertion-event/master.m3u8,Ad‑Event,"HLS, H.264, 1080 p",SCTE‑35 events
+https://www.aicitychallenge.org/,AI City Challenge,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, Multi-task",Urban traffic
+AI demos,AI Upscale,480p to 4K,ML enhanced
+https://playertest.longtailvideo.com/adaptive/oceans_aes/oceans_aes.m3u8,Akamai HD Stream Test,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: HLS, Multi-bitrate",CDN test stream
+https://bitdash-a.akamaihd.net/content/MI201109210084_1/m3u8s/f08e80da-bf1d-4e3d-8899-f0f6155f6efa.m3u8,Akamai HLS Demo,"6 renditions, 240p to 1080p",Adaptive bitrate test stream
+https://irtdashreference-i.akamaihd.net/dash/live/901161/keepixo1/playlistBR2.m3u8,Akamai Live HLS,"720p, 30fps, H.264",Live streaming test
+https://8kdemo.akamaized.net/hls/live/801156/8k/playlist.m3u8,Akamai 8 K Live,"HLS, H.265, 8 K, live",8 K live HEVC
+https://8kdemo.akamaized.net/dash/live/801156/8k/manifest.mpd,Akamai 8 K DASH,"DASH, HEVC, 8 K",8 K HEVC on‑air
+https://slashdemo.akamaized.net/test/lowlatency/manifest.mpd,Akamai DASH LL,"DASH, LL‑DASH, AVC",Low‑latency Akamai
+https://cph-msl.akamaized.net/hls/live/2000341/test/master.m3u8,Akamai Live 1080p,"HLS, H.264, 1080 p, live",Continuous live loop
+https://dash.akamaized.net/akamai/tos_hd/manifest.mpd,Akamai Test Clear,"DASH, AVC, 1080 p",Akamai clear demo
+https://media.xiph.org/video/derf/yuv/akiyo_cif.yuv,Akiyo CIF,".yuv, 352×288",CIF news clip
+https://www.arri.com/en/learn-help/learn-help-camera-system/camera-sample-footage-reference-image,ALEXA 35 LogC4,"4.6K, 800 ASA",New LogC4 encoding
+https://cdn.alibaba.com/video/av1_demo/manifest.mpd,Alibaba AV1,"DASH, AV1, 1080 p",AV1 comparison clip
+https://cdn.alibaba.com/video/vp9_demo/manifest.mpd,Alibaba VP9,"DASH, VP9, 1080 p",AV1 vs VP9 compare
+http://alov300pp.joomlafree.it/,ALOV Dataset,"Resolution: Multiple, Codec: JPEG sequences, FPS: Various, Format: Images",Long-term tracking
+https://github.com/salesforce/ALPRO,ALPRO Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 5M videos",Video-language pre-train
+https://amass.is.tue.mpg.de/,AMASS Dataset,"Resolution: MoCap data, Codec: SMPL format, FPS: Various, Format: NPZ, 40 hours",Motion capture
+https://uhdcontent.azureedge.net/costarica_4k_hdr10.mp4,Amazon Costa Rica HDR,"MP4, HEVC, 3840×2160, HDR10",HDR waterfall clip
+https://uhdcontent.azureedge.net/landscape_hdr10.mp4,Amazon Landscape HDR,"MP4, HEVC, 3840×2160, HDR10",HDR jungle clip
+https://amd-8k-demo.s3.amazonaws.com/demo8k.mp4,AMD 8 K Test,"MP4, H.265, 7680×4320",8 K GPU demo
+ARRI footage archive,AMIRA ProRes,"3.4K, ProRes 4444",ProRes 4444 sample
+http://activity-net.org/download.html,ANET Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 20K videos",ActivityNet benchmark
+https://github.com/SysCV/AnimalTrack,AnimalTrack Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 10 categories",Animal tracking
+http://people.cs.uchicago.edu/~rbg/ants/,Ant Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, Colony videos",Ant colony tracking
+https://github.com/ucas-vg/Anti-UAV,Anti-UAV Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 318 videos",Counter-drone tracking
+https://aomedia.org/av1/test-materials/,AOM AV1 - Chimera,"Resolution: 1920x1080, Codec: AV1, FPS: 24, Format: WebM, 10-bit",AV1 codec test content
+NARA catalog,Apollo 11,Restored HD,Moon landing video
+http://apolloscape.auto/,ApolloScape Dataset,"Resolution: 3384x2710, Codec: JPEG sequences, FPS: N/A, Format: Images, 140K frames",Autonomous driving
+https://developer.apple.com/streaming/examples/,Apple HLS Test Streams,"Resolution: Multiple, Codec: H.264/HEVC, FPS: Various, Format: HLS, fMP4",Apple reference streams
+https://devstreaming-cdn.apple.com/videos/streaming/examples/360_hevc/main.m3u8,Apple 360° HEVC,"HLS, HEVC, 7680×3840",360° 8 K clip
+https://devstreaming-cdn.apple.com/videos/streaming/examples/360_pano/main.mp4,Apple 360 Pano,"MP4, HEVC, 6144×3072",360° pano 6K
+https://devstreaming-cdn.apple.com/videos/streaming/examples/360_audio/main.m3u8,Apple 360 Spatial,"HLS, HEVC, 3840×3840",360° spatial audio
+https://devstreaming-cdn.apple.com/videos/streaming/examples/adv_subtitles/master.m3u8,Apple AdvSubs,"HLS, H.264, 1080 p, TTML",Advanced subtitle demo
+https://devstreaming-cdn.apple.com/videos/streaming/examples/adv_dv_atmos/main.m3u8,Apple Becoming You,"HLS, HEVC/H.264, 4 K UHD, Dolby Vision, Atmos, CMAF",Dolby Vision + Atmos documentary sample
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9_cc/master.m3u8,Apple BipBop CC,"HLS, H.264, 540 p",BipBop CEA‑708
+https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_adv_example_hevc/master.m3u8,Apple BipBop HEVC,"HLS, HEVC, 1080 p, CMAF",BipBop in HEVC fMP4
+https://devstreaming-cdn.apple.com/videos/streaming/examples/historic_planet_content_2023-10-26-3d-video/main.m3u8,Apple Historic Planet 3D,"HLS, MV‑HEVC, 4 K‑per‑eye",MV‑HEVC spatial video
+https://devstreaming-cdn.apple.com/videos/streaming/examples/immersive_8k/main.m3u8,Apple Immersive 8 K,"HLS, MV‑HEVC, 8 K 90",Immersive 8 K 90 fps
+https://devstreaming-cdn.apple.com/videos/streaming/examples/immersive_hdr/main.mp4,Apple Immersive HDR,"HLS (mp4), 4 K per eye, HDR",MV‑HEVC HDR sample
+https://devstreaming-cdn.apple.com/videos/streaming/examples/low_latency_hls/index.m3u8,Apple LL‑HLS,"HLS, LL‑HLS, 1080 p",Low‑latency HLS
+https://devstreaming-cdn.apple.com/videos/streaming/examples/prores_hdr.mov,Apple ProRes HDR,".mov, ProRes 422 HQ, HDR10",Apple ProRes 4 K HDR
+https://devstreaming-cdn.apple.com/videos/streaming/examples/spatial_video/main.m3u8,Apple Spatial Audio,"HLS, HEVC, 1280×1280",Spatial audio demo
+https://devstreaming-cdn.apple.com/videos/streaming/examples/wide_fov/main.m3u8,Apple Wide FOV,"HLS, HEVC, 3840×3840",Wide FOV demo
+ARD technical specifications,ARD HD Test Pattern,"1920×1080, 50Hz",Broadcast calibration pattern
+https://www.argoverse.org/,Argoverse Dataset,"Resolution: 1920x1200, Codec: JPEG sequences, FPS: 10, Format: Images",HD maps and tracking
+https://www.arri.com/en/learn-help/learn-help-camera-system/camera-sample-footage,ARRI ALEXA 65 Sample,"Resolution: 6560x3100, Codec: ARRIRAW, FPS: 24, Format: ARX, 6.5K, 16-bit",Large format cinema camera footage
+https://arriraw-downloads.s3.amazonaws.com/amira_prores.mov,ARRI AMIRA ProRes,".mov, ProRes 4444, 2 K",AMIRA ProRes
+https://arri-hdr.s3.amazonaws.com/arriraw_hdr_sample.mxf,ARRI ARRIRAW HDR,".mxf, ARRIRAW, 4.5 K",ARRIRAW HDR sample
+https://arriraw-downloads.s3.amazonaws.com/Alexa65_OpenGate.mxf,ARRI OpenGate ARRIRAW,".mxf, ARRIRAW, 6560×3100",ALEXA 65 RAW
+https://test-streams.mux.dev/arte/chinese/artefr.m3u8,Arte Subs,"HLS, H.264, 720 p, VTT",Arte Chinese subs
+http://www.openu.ac.il/home/hassner/data/ASLAN/ASLAN.html,ASLAN Dataset,"Resolution: Multiple, Codec: Various, FPS: Various, Format: AVI, 3.6K videos",Action similarity tests
+https://github.com/google-research/google-research/tree/master/assemblenet,AssembleNet Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, Charades",Multi-stream assembly
+https://irc.atr.jp/sets/ATC_dataset/,ATC Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: Various, Format: MP4, 40 days",Shopping center
+Dolby demos,Atmos Demo,7.1.4 channels,Object audio
+https://www.atsc.org/atsc-documents/a3412017-video/,ATSC 3.0 Test Streams,"Resolution: 1080p/4K, Codec: HEVC/H.265, FPS: 60, Format: DASH, HDR/HFR",Next-gen TV tests
+https://bozcani.github.io/auairdataset,AU-AIR Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, 8 hours",Aerial tracking
+SpectraCal,AutoCal Patterns,3D LUT capable,Automated calibration
+https://aomedia.googlesource.com/aom/,AV1 Film Grain Tests,Various resolutions with grain parameters,Film grain synthesis validation
+https://aomedia.org/av1/test-vectors/,AV1 Test Vectors,"Resolution: Multiple, Codec: AV1, FPS: Various, Format: WebM/OBU, 10/12-bit",Next-gen codec tests
+https://research.google.com/ava/,AVA Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 80 classes",Atomic action tests
+https://research.google.com/ava/index.html,AVA-Kinetics,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, Crossover",Atomic actions
+AVS Forum,AVS Demo Set,"Atmos, DV",Community demos
+https://github.com/Telecommunication-Telemedia-Assessment/AVT-VQDB-UHD-1,AVT-VQDB-UHD-1,"Resolution: 3840x2160, Codec: HEVC/VP9/AV1, FPS: 60, Format: MP4/WebM",4K subjective quality
+AWS Elemental demos,AWS CMAF Demo,HLS+DASH unified,Common Media Application Format test
+AWS MediaStore demos,AWS ULL Stream,"CMAF chunks, 1-second segments",Sub-3 second latency demo
+https://chime-demo-live.s3.amazonaws.com/manifest.mpd,AWS Chime Live,"DASH, LL‑DASH, 720 p",LL‑DASH WebRTC demo
+https://aws-elemental-demo.s3.amazonaws.com/pr/playlist.m3u8,AWS Elemental PR,"HLS, PR/AES, AVC",AWS PR sample
+https://aws-elemental-demo.s3.amazonaws.com/wv/playlist.m3u8,AWS Elemental WV,"HLS, CENC/WV, AVC",AWS WV sample
+https://aws-hdr10plus-test.s3.amazonaws.com/test_hdr10+.mp4,AWS HDR10+ Test,"MP4, HEVC, HDR10+, 4 K",AWS HDR10+
+https://aws-hlg-test.s3.amazonaws.com/test_hlg.mp4,AWS HLG Test,"MP4, HEVC, HLG, 4 K",AWS HLG test
+https://aws-vod-test.s3.amazonaws.com/subs/manifest.m3u8,AWS MediaConvert Subs,"HLS, H.264, 1080 p, VTT",MC burned captions
+https://aws-mp-test.s3.amazonaws.com/manifest.mpd,AWS MediaPackage Subs,"DASH, AVC, 1080 p, TTML",MC external TT
+https://aws-sports-test.s3.amazonaws.com/4k/manifest.mpd,AWS Sports 4 K,"DASH, AVC, 4 K",Sports highlight 4 K
+https://download.axinom.com/clear/tears/manifest.mpd,Axinom Clear,"DASH, AVC, 1080 p",Axinom clear stream
+https://bitdash-a.akamaihd.net/content/tears-fairplay/manifest.mpd,Axinom FairPlay,"DASH, CENC, AVC",FairPlay encrypted
+https://download.axinom.com/fairplay/tears/playlist.m3u8,Axinom FairPlay,"HLS, SAMPLE‑AES/FP, AVC",FP encrypted ToS
+https://download.axinom.com/playready/tears/manifest.mpd,Axinom PlayReady,"DASH, CENC, AVC",PlayReady encrypted
+https://download.axinom.com/widevine/tears/manifest.mpd,Axinom Widevine,"DASH, CENC, AVC",Widevine encrypted
+Azure Media Player demos,Azure DRM Demo,"1080p, PlayReady DRM",PlayReady protected content
+https://ampdemo.azureedge.net/,Azure Media Services,"Resolution: Multiple, Codec: H.264/HEVC, FPS: Various, Format: DASH/HLS, DRM",Cloud streaming samples
+http://ampdemo.azureedge.net/ams_samplestreams.html,Azure Smooth Demo,"Multi-bitrate, 1080p max",Microsoft Smooth Streaming test
+http://amssamples.streaming.mediaservices.windows.net/634cd01c-6822-4630-8444-8dd6279f94c6/CaminandesLlamaDrama4K.ism/manifest(format=m3u8-aapl),Azure 4 K Caminandes,"HLS, H.264, 4 K",4 K llama short
+http://amssamples.streaming.mediaservices.windows.net/91492735-c523-432b-ba01-faba6c2206a2/AzureMediaServicesPromo.ism/manifest(format=m3u8-aapl),Azure AMS Promo 1,"HLS, H.264, 1080 p",Azure AMS promo clip
+http://amssamples.streaming.mediaservices.windows.net/69fbaeba-8e92-4740-aedc-ce09ae945073/AzurePromo.ism/manifest(format=m3u8-aapl),Azure AMS Promo 2,"HLS, H.264, 1080 p",Azure promo clip 2
+http://amssamples.streaming.mediaservices.windows.net/encrypted/fairplay/playlist.m3u8,Azure FP Demo,"HLS, SAMPLE‑AES, FP",Azure FP HLS
+http://amssamples.streaming.mediaservices.windows.net/encrypted/playready/manifest.mpd,Azure PR Demo,"DASH, CENC/PR, AVC",Azure PR stream
+http://amssamples.streaming.mediaservices.windows.net/ttml/manifest(format=m3u8-aapl),Azure TTML,"HLS, H.264, 1080 p, TTML",Azure TTML sample
+http://amssamples.streaming.mediaservices.windows.net/webvtt/manifest(format=m3u8-aapl),Azure WebVTT,"HLS, H.264, 1080 p, VTT",Azure WebVTT sample
+http://amssamples.streaming.mediaservices.windows.net/encrypted/widevine/manifest.mpd,Azure WV Demo,"DASH, CENC/WV, AVC",Azure WV stream
+Test collections,Banding Test,10-bit test,Gradient smoothness
+CDN tests,Bandwidth Test,1-1000 Mbps,Network stress
+https://test-streams.mux.dev/x36xhzz/x36xhzz_360p.m3u8,BBB 360 p,"HLS, H.264, 360 p",BBB single 360 p
+https://test-streams.mux.dev/x36xhzz/x36xhzz_480p.m3u8,BBB 480 p,"HLS, H.264, 480 p",BBB single 480 p
+https://test-videos.co.uk/vids/bigbuckbunny/4k60.mp4,BBB 4 K 60 fps,"MP4, H.264, 3840×2160 60",BBB 60 fps 4 K
+https://streamy.website/av1/bbb_4k_av1.mp4,BBB 4 K AV1,"MP4, AV1, 3840×2160",BBB 4 K AV1
+https://streamy.website/hevc/bbb_4k_hevc.mp4,BBB 4 K HEVC,"MP4, HEVC, 3840×2160",BBB 4 K HEVC
+https://streamy.website/vp9/bbb_4k_vp9.webm,BBB 4 K VP9,"WebM, VP9, 3840×2160",BBB 4 K VP9
+https://test-streams.mux.dev/bbb_30fps/bbb_30fps.m3u8,BBB 60 fps,"HLS, H.264, 1080 p 60",BBB 60 fps variant
+https://test-streams.mux.dev/x36xhzz/x36xhzz_720p.m3u8,BBB 720 p,"HLS, H.264, 720 p",BBB single 720 p
+https://rdmedia.bbc.co.uk/testcard/vod/testcardF-1080i.mxf,BBC Test Card F HD,"Resolution: 1920x1080, Codec: Uncompressed, FPS: 50i, Format: MXF, PAL",Broadcast test pattern
+https://rdmedia.bbc.co.uk/testcard/vod/testcardJ-2160p50.ts,BBC Test Card J 4K,"Resolution: 3840x2160, Codec: HEVC/H.265, FPS: 50p, Format: TS, DVB-T2",UHD broadcast test pattern
+https://bbc-demo-fp.s3.amazonaws.com/playlist.m3u8,BBC FP,"HLS, SAMPLE‑AES, 720 p",BBC FP HLS
+https://bbc-hlg.s3.amazonaws.com/football_hlg.mp4,BBC HLG Football,"MP4, HEVC, 3840×2160, HLG",HLG sports sample
+https://bbc-hlg.s3.amazonaws.com/nature_hlg.mp4,BBC HLG Nature,"MP4, HEVC, 3840×2160, HLG",HLG nature sample
+https://test-streams.mux.dev/bbc/bbc.mpd,BBC Olympics,"DASH, AVC, 1080 p",BBC adaptive demo
+https://bbc-demo-pr.s3.amazonaws.com/manifest.mpd,BBC PR,"DASH, PR, 720 p",BBC PR DASH
+https://test-streams.mux.dev/bbc/bbc.m3u8,BBC Sport Live,"HLS, H.264, 720 p, live",BBC sport feed
+https://bbc-demo.subs/manifest.mpd,BBC TTML,"DASH, AVC, 720 p, TTML",BBC News TTML sample
+https://bdd-data.berkeley.edu/portal.html,BDD-A Dataset,"Resolution: 1280x720, Codec: H.264/AVC, FPS: 30, Format: MP4, 1.2K videos",Attention dataset
+https://github.com/JinkyuKimUCB/BDD-X-dataset,BDD-X Dataset,"Resolution: 1280x720, Codec: H.264/AVC, FPS: 30, Format: MP4, 7K videos",Driving explanations
+http://bdd-data.berkeley.edu,BDD100K Dataset,"720p, 30fps, ~40 seconds per video, GPS/IMU data","100,000 driving videos for autonomous driving research"
+https://bdd-data.berkeley.edu/,BDD100K Dataset,"Resolution: 1280x720, Codec: H.264/AVC, FPS: 30, Format: MP4, 100K videos",Diverse driving video
+https://github.com/msmith491/honeybee-tracking,Bee Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, Hive videos",Honeybee tracking
+http://groups.inf.ed.ac.uk/vision/BEHAVEDATA/INTERACTIONS/,BEHAVE Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 25, Format: AVI, Interactions",Fight detection
+BenQ support,BenQ Gaming,"1080p, 240Hz",Low latency test
+https://github.com/TemugeB/BEOID,BEOID Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, 58 sequences",Object interactions
+http://distribution.bbb3d.renderfarming.net/video/mp4/bbb_sunflower_1080p_30fps_normal.mp4,Big Buck Bunny 1080p 30fps,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, Duration: 10:34, Bitrate: 3Mbps",HD version of popular test content
+http://distribution.bbb3d.renderfarming.net/video/mp4/bbb_sunflower_2160p_60fps_normal.mp4,Big Buck Bunny 4K 60fps,"Resolution: 3840x2160, Codec: H.264/AVC, FPS: 60, Format: MP4, Duration: 10:34, Bitrate: 8Mbps",Open source animated short film in 4K
+http://rll.berkeley.edu/bigbird/,BigBIRD Dataset,"Resolution: 1280x1024, Codec: H.264/AVC, FPS: 30, Format: MP4, 600 views",Object scanning
+https://github.com/BioroboticsLab/biotracker,BioTracker Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, Various",Biological tracking
+http://mcislab.github.io/BIT-Interaction.html,BIT-Interaction,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: AVI, 8 classes",Close interaction
+https://bitmovin.com/demos/drm,Bitmovin DRM Test,"1080p, H.264",Widevine and PlayReady test
+https://bitmovin.com/demos/stream-test,Bitmovin Test Content,"Resolution: Multiple, Codec: H.264/H.265/VP9/AV1, FPS: Various, Format: DASH/HLS",Multi-codec test streams
+https://bitmovin-a.akamaihd.net/content/bbb-360/bbb-360.mpd,Bitmovin 360 BBB,"DASH, AVC, 4096×2048",360° BBB
+https://bitmovin-a.akamaihd.net/content/rolling-360/playlist.m3u8,Bitmovin 360 Rolling,"HLS, H.264, 4096×2048",360° rolling stones
+https://bitmovin-a.akamaihd.net/content/sintel-360/sintel-360.mpd,Bitmovin 360 Sintel,"DASH, AVC, 4096×2048",360° Sintel
+https://bitmovin-a.akamaihd.net/content/bbb/4k/av1/manifest.mpd,Bitmovin 4 K AV1,"DASH, AV1, 4 K",4 K AV1 demo
+https://bitmovin-a.akamaihd.net/content/cea608/live.m3u8,Bitmovin 608/708,"HLS, H.264, 1080 p, 608/708",CEA‑608/708 demo
+https://bitmovin-a.akamaihd.net/content/MI201109210084_1/hls/atmos.m3u8,Bitmovin Atmos,"HLS, Atmos, 768 k audio",Atmos music demo
+https://bitmovin-a.akamaihd.net/content/bbb/hdr/av1_hdr.mpd,Bitmovin AV1 HDR,"DASH, AV1 HDR, 1080 p",AV1 HDR test
+https://bitmovin-a.akamaihd.net/content/bbb/bbb_av1/bbb_av1.mpd,Bitmovin BBB AV1,"DASH, AV1, 1080 p",Bitmovin AV1 stream
+https://bitmovin-a.akamaihd.net/content/bbb/hevc/BBB.4k.hevc.mpd,Bitmovin BBB HEVC,"DASH, HEVC, 4 K",BBB HEVC CMAF
+https://bitmovin-a.akamaihd.net/content/fairplay/hls/playlist.m3u8,Bitmovin FairPlay,"HLS, SAMPLE‑AES, FP",FairPlay HLS demo
+https://bitmovin-a.akamaihd.net/content/sintel_ismc/manifest.mpd,Bitmovin IMSC,"DASH, AVC, 1080 p, IMSC",Bitmovin IMSC demo
+https://bitmovin-a.akamaihd.net/content/hevc/playready/manifest.mpd,Bitmovin PR HEVC,"DASH, HEVC, PR",HEVC PR demo
+https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8,Bitmovin Sintel HLS,"HLS, H.264, 4 K ABR",Sintel multirate demo
+https://bitmovin-a.akamaihd.net/content/sintel/sintel_vp9/sintel_vp9.mpd,Bitmovin Sintel VP9,"DASH, VP9, 1080 p",Sintel VP9 demo
+https://bitmovin-a.akamaihd.net/content/av1/widevine/manifest.mpd,Bitmovin WV AV1,"DASH, AV1, WV",AV1 WV demo
+Calibration sites,Black Crush Test,0-255 levels,Shadow detail
+https://www.blackmagicdesign.com/products/blackmagicursaminipro12k/gallery,Blackmagic URSA 12K Sample,"Resolution: 12288x6480, Codec: Blackmagic RAW, FPS: 60, Format: BRAW, 12K",Ultra high resolution test footage
+https://blackmagic-hdr.s3.amazonaws.com/pocket6k_hdr.braw,Blackmagic BRAW HDR,".braw, BRAW, 6 K",BRAW HDR sample
+https://blackmagicraw.com/sample/pocket6k.braw,Blackmagic Pocket 6 K,".braw, 6144×3456",BRAW 6 K
+https://download.blender.org/durian/trailer/sintel_trailer-4k.mp4,Blender BBB 4 K H.264,"MP4, H.264, 3840×2160",BBB 4 K 24 fps
+https://download.blender.org/cosmos/trailer/cosmos_4k.mp4,Blender Cosmos 4 K,"MP4, H.264, 3840×2160",Cosmos Laundromat 4 K
+https://orange.blender.org/downloads/elephants_dream_4k.mp4,Blender ED 4 K,"MP4, H.264, 3840×2160",Elephants Dream 4 K
+https://download.blender.org/durian/movies/Sintel_4k.mp4,Blender Sintel 4 K,"MP4, H.264, 3840×2160",Sintel 4 K 24 fps
+https://mango.blender.org/wp-content/download/ToS/steel_4k.mp4,Blender ToS 4 K,"MP4, H.264, 3840×2160",Tears of Steel 4 K
+https://www.blackmagicdesign.com/products/blackmagicpocketcinemacamera/gallery,BMPCC 6K Forest,"6144×3456, 50fps, 12-bit, CQ5",Natural lighting BRAW sample
+Blackmagic gallery,BMPCC 6K Night,"6K, 25fps, ISO 3200, Gen5 Color",Low light BRAW footage
+http://www.multitel.be/boss,BOSS Dataset,"Resolution: 288x384, Codec: MPEG-4, FPS: 25, Format: AVI, Train station",Surveillance dataset
+http://brain4cars.com/,Brain4Cars Dataset,"Resolution: 1280x720, Codec: H.264/AVC, FPS: 30, Format: MP4, 2M frames",Driver anticipation
+Sony demos,Bravia Core Demo,"4K, 80Mbps",High bitrate test
+https://serre-lab.clps.brown.edu/resource/breakfast-actions-dataset/,Breakfast Dataset,"Resolution: 320x240, Codec: H.264/AVC, FPS: 15, Format: AVI, 48 classes",Morning routine tests
+https://bcovlive-a.akamaihd.net/subs/live.m3u8,Brightcove Subs,"HLS, H.264, 720 p, VTT",Brightcove VTT demo
+http://csr.bu.edu/BU-TIV/BUTIV.html,BU-TIV Dataset,"Resolution: 320x240, Codec: H.264/AVC, FPS: 30, Format: AVI, 16 videos",Thermal infrared
+https://media.xiph.org/video/derf/yuv/bus_cif.yuv,Bus CIF,".yuv, 352×288",Classic CIF clip
+https://buydrm.com/multikey-demo/,BuyDRM KeyOS Test,DASH encrypted,Multi-key DRM test
+https://vilab.blogs.bristol.ac.uk/2020/02/2375/,BVI-DVC Database,Various resolutions optimized for CNN training,Training database for deep video compression
+https://github.com/bristol-vision-institute/BVI-DVC,BVI-DVC Database,"Resolution: Multiple, Codec: DVC/H.265/AV1, FPS: 30, Format: MP4, Neural codec",Deep video compression
+https://www.bristol.ac.uk/vision-institute/research/bvi-hd-video-database/,BVI-HD Database,"Resolution: 1920x1080, Codec: H.264/HEVC, FPS: 25, Format: YUV, Various content",HD texture tests
+https://github.com/bristol-vision-institute/BVI-SR,BVI-SR Database,"Resolution: Multiple, Codec: H.264/HEVC, FPS: 30, Format: MP4, Downsampled",Spatial resolution tests
+https://github.com/ifzhang/ByteTrack,ByteTrack Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, Multiple",Simple online tracking
+CineD samples,C200 Cinema RAW,"4K, 12-bit, 4:4:4",Cinema RAW Light format
+https://github.com/facebookarchive/C3D,C3D Dataset,"Resolution: 112x112, Codec: H.264/AVC, FPS: 30, Format: AVI, Sports-1M",3D ConvNet data
+Canon cinema samples,C500 MkII Sample,"5952×3140, 12-bit",6K Cinema RAW
+Canon samples,C70 XF-AVC,"4K, 10-bit 4:2:2",Long GOP test footage
+https://data.nvision2.eecs.yorku.ca/CAD-120/,CAD-120 Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: AVI, RGB-D",Activities with objects
+https://data.nvision2.eecs.yorku.ca/CAD-60/,CAD-60 Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: AVI, RGB-D",Daily activities
+http://cadcd.uwaterloo.ca/,CADC Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 10, Format: MP4, Snow/rain",Canadian weather
+Portrait Displays,CalMAN Test,Rec.709/2020,Industry standard
+https://www.usa.canon.com/internet/portal/us/home/products/details/cameras/cinema-eos/eos-c500-mark-ii,Canon C500 Mark II,"Resolution: 5952x3140, Codec: Cinema RAW Light, FPS: 60, Format: CRM, 5.9K",Cinema camera sample footage
+https://canonraw-downloads.s3.amazonaws.com/EOS_R5_8k.crm,Canon R5 8 K RAW,".crm, 8 K RAW",".crm, 8192×4320"
+https://canon-hdr.s3.amazonaws.com/canon8k_hdr.cr3,Canon RAW HDR,".crm, CanonRAW, 8 K",Canon 8 K RAW
+https://lafi.github.io/LPN/,CARPK Dataset,"Resolution: 1280x720, Codec: JPEG images, FPS: N/A, Format: Images, 1.4K images",Aerial parking lot
+https://homepages.inf.ed.ac.uk/rbf/CAVIARDATA1/,CAVIAR Dataset,"Resolution: 384x288, Codec: MPEG-2, FPS: 25, Format: MPG, PAL",Context aware vision
+CBC technical services,CBC News HD,"1080i, 29.97fps",News channel test feed
+https://cbclivedemo.dash.westerndigital.com/hls/master.m3u8,CBC News Live,"HLS, H.264, 720 p, live",Canadian news feed
+https://www.votchallenge.net/vot2019/dataset.html,CDTB Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: MP4, RGB-D",Color and depth track
+https://www.cdvl.org/,CDVL - Dinner,"Resolution: 720x480, Codec: MPEG-2, FPS: 29.97, Format: MPG, 4:2:2",Indoor scene reference
+https://cdvl.org/,CDVL Test Sequences,"Various formats including Netflix 4K, SVT professional footage",High-quality source video sequences for R&D
+https://www.cdvl.org/download/duckstakeoff.mpg,CDVL DucksTakeOff,".mpeg, 1920×1080",Ducks take‑off clip
+https://www.cdvl.org/download/foreman_hd.mpg,CDVL ForemanHD,".mpeg, 1920×1080",Foreman HD remake
+https://www.cdvl.org/download/snowboard.mpg,CDVL Snowboard,".mpeg, 1920×1080",HD snowboard clip
+https://www.cdvl.org/download/trucknight.mpg,CDVL TruckNight,".mpeg, 1920×1080",Night truck clip
+https://github.com/yuezunli/celeb-deepfakeforensics,Celeb-DF Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 6K videos",Celebrity deepfakes
+http://celltrackingchallenge.net/,Cell Tracking,"Resolution: Multiple, Codec: TIFF sequences, FPS: Various, Format: Images",Microscopy tracking
+https://github.com/xingyizhou/CenterTrack,CenterTrack Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, MOT17+",Center-based tracking
+,CH-SIMS Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, 2.2K videos",Chinese multimodal
+http://gesture.chalearn.org/,ChaLearn Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 20, Format: AVI, RGB-D",Gesture recognition
+https://prior.allenai.org/projects/charades,Charades Dataset,"Resolution: 480p, Codec: H.264/AVC, FPS: 24, Format: MP4, 157 actions",Activity understanding
+https://prior.allenai.org/projects/charades-ego,CharadesEgo Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 24, Format: MP4, 68K videos",First-person actions
+ChromaPure,ChromaPure Set,ISF modes,THX certified
+https://www.aicitychallenge.org/2021-data-and-evaluation/,CityFlow Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 10, Format: MP4, 3.25 hours",Multi-camera tracking
+https://bitbucket.org/shanshanzhang/citypersons,CityPersons Dataset,"Resolution: 2048x1024, Codec: PNG images, FPS: N/A, Format: Images, 5K images",Urban pedestrians
+https://www.cityscapes-dataset.com/,Cityscapes Dataset,"Resolution: 2048x1024, Codec: PNG sequences, FPS: 17, Format: Images",Urban scene understanding
+https://media.xiph.org/video/derf/yuv/city_4cif.yuv,City 4CIF,".yuv, 704×576",Classic 4CIF clip
+http://clappr.io/highline.mp4,Clappr Default,Progressive MP4,Default Clappr test video
+https://github.com/jayleicn/ClipBERT,ClipBERT Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 5.6M videos",Video-language tasks
+https://customer-f33zs165nr7gyfy4.cloudflarestream.com/6b9e68b07dfee8cc2d116e4c51d6a957/manifest/video.m3u8,Cloudflare Demo,Auto-adaptive quality,Global CDN delivery test
+http://mocap.cs.cmu.edu/,CMU MoCap Dataset,"Resolution: Motion data, Codec: C3D/AMC, FPS: 120, Format: MoCap, 2.6K sequences",Motion capture
+http://domedb.perception.cs.cmu.edu/,CMU Panoptic,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, 480 VGA views",Multi-view social
+http://multicomp.cs.cmu.edu/resources/cmu-mosei-dataset/,CMU-MOSEI Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 23K videos",Multimodal sentiment
+http://multicomp.cs.cmu.edu/resources/cmu-mosi-dataset/,CMU-MOSI Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 2.2K videos",Multimodal sentiment
+https://media.xiph.org/video/derf/yuv/coastguard_cif.yuv,Coastguard CIF,".yuv, 352×288",Classic CIF clip
+Codec tests,Codec Torture,Edge cases,Stress patterns
+https://coin-dataset.github.io/,COIN Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 180 tasks",Comprehensive instruction
+https://www.robots.ox.ac.uk/~vgg/research/condensed-movies/,Condensed Movies,"Resolution: Multiple, Codec: H.264/AVC, FPS: 24, Format: MP4, 3K movies",Story understanding
+https://contactpose.cc.gatech.edu/,ContactPose Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, RGB-D-thermal",Hand-object contact
+https://media.xiph.org/video/derf/yuv/container_qcif.yuv,Container QCIF,".yuv, 176×144",QCIF clip
+Calibration tools,Convergence Test,Grid patterns,Display alignment
+THEOplayer Conviva plugin,Conviva Demo,QoE monitoring enabled,Analytics integration test
+https://test-videos.co.uk/vids/cosmos_fire/cosmos_fire_4k.mp4,Cosmos Fire 4 K,"MP4, H.264, 3840×2160, 40 Mbps",Cosmos fire render
+https://test-videos.co.uk/vids/cosmos_motion/cosmos_motion_4k.mp4,Cosmos Motion 4 K,"MP4, H.264, 3840×2160, 50 Mbps",Cosmos cam motion
+https://cdn.coverr.co/videos/coverr-birds-sky-4-157.mp4,Coverr Birds4K,"MP4, H.264, 4 K",Birds in sky 4 K
+https://cdn.coverr.co/videos/coverr-drone-city-4-157011.mp4,Coverr DroneCity4K,"MP4, H.264, 4 K",Drone over city
+https://covier-dataset.github.io/,CoVieR Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 10K videos",Video reasoning tests
+https://gdo152.llnl.gov/cowc/,COWC Dataset,"Resolution: Multiple, Codec: JPEG images, FPS: N/A, Format: Images, 32K cars",Cars overhead
+https://media.xiph.org/video/derf/yuv/crew_4cif.yuv,Crew 4CIF,".yuv, 704×576",Classic 4CIF clip
+https://github.com/DmZhukov/CrossTask,CrossTask Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 4.7K videos",Instructional video
+https://www.crowdcounting.org/,Crowd Dataset,"Resolution: Multiple, Codec: JPEG images, FPS: N/A, Format: Images, Multiple",Crowd counting
+https://www.openu.ac.il/home/hassner/data/violentflows/,Crowd Violence,"Resolution: 320x240, Codec: H.264/AVC, FPS: 30, Format: AVI, 246 videos",Violence detection
+https://www.ee.cuhk.edu.hk/~rzhao/,CrowdFlow Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 25, Format: AVI, Crowd flow",Optical flow
+https://www.crowdhuman.org/,CrowdHuman Dataset,"Resolution: Multiple, Codec: JPEG images, FPS: N/A, Format: Images, 24K images",Crowded scenes
+https://cvlab.cse.msu.edu/project-crowd-surge.html,CrowdSurge Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: Various, Format: MP4, Stampedes",Crowd disasters
+https://cr-demo.s3.amazonaws.com/ass_subs.m3u8,Crunchyroll ASS,"HLS, H.264, 720 p, ASS",Anime with ASS subs
+http://vision.eng.shizuoka.ac.jp/mod/page/view.php?id=23,CSIQ Video Database,"Resolution: 832x480, Codec: H.264/HEVC, FPS: 24-30, Format: AVI, 10 seconds",Quality assessment tests
+IMAIOS platform,CT Simulation,DICOM visualization,Medical imaging training
+http://www.cse.cuhk.edu.hk/leojia/projects/detectabnormal/dataset.html,CUHK Avenue,"Resolution: 640x360, Codec: H.264/AVC, FPS: 25, Format: AVI, 37 videos",Abnormal event detection
+http://www.ee.cuhk.edu.hk/~xgwang/CUHK_occlusion.html,CUHK Occlusion,"Resolution: Multiple, Codec: JPEG images, FPS: N/A, Format: Images, 1K images",Occlusion dataset
+http://www.ee.cuhk.edu.hk/~xgwang/CUHK_square.html,CUHK Square Dataset,"Resolution: 720x576, Codec: AVI video, FPS: 25, Format: AVI, 60 min",Crowded scenes
+http://www.cvc.uab.es/adas/site/?q=node/7,CVC Pedestrian,"Resolution: 640x480, Codec: PNG images, FPS: N/A, Format: Images, Multiple",Three datasets
+http://sse.tongji.edu.cn/linzhang/CVD2014/CVD2014.htm,CVD2014 Database,"Resolution: 1920x1080, Codec: H.264/HEVC, FPS: 30, Format: MP4, 5 seconds",Color video tests
+https://qualinet.github.io/databases/video/cvqad/,CVQAD Database,"H.265/HEVC, H.266/VVC, AV1, H.264/AVC, VP9 codecs","1,022 compressed videos from 36 reference sequences"
+http://www.gavrila.net/Datasets/Daimler_Pedestrian_Benchmark_D/daimler_pedestrian_benchmark_d.html,Daimler Pedestrian,"Resolution: 640x480, Codec: PNG images, FPS: N/A, Format: Images, 15K samples",Pedestrian detection
+https://github.com/DanceTrack/DanceTrack,DanceTrack Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 20, Format: MP4, 100 videos",Dance tracking
+https://livesim.dashif.org/livesim/testpic_2s/Manifest.mpd,DASH-IF Live Simulator,"Resolution: Multiple, Codec: H.264/HEVC, FPS: Various, Format: DASH, Live",Live streaming test source
+https://dashif.org/test-vectors/,DASH-IF VOD Test Vectors,"Resolution: Multiple, Codec: H.264/HEVC, FPS: Various, Format: DASH, ABR",On-demand streaming tests
+https://reference.dashif.org/dash.js/3.1.3/samples/ll/dash.mpd,dash.js LL‑DASH,"DASH, LL‑DASH, AVC",Low‑latency profile
+https://reference.dashif.org/dash.js/nightly/samples/avc1/bbb.mpd,dash.js Nightly,"DASH, AVC, 720 p",Regression stream
+https://dash.akamaized.net/akamai/bbb_ondemand/HEVC/bbb_hevc.mpd,DASH‑IF BBB HEVC,"DASH, HEVC, 1080 p",BBB HEVC main profile
+https://dash.akamaized.net/akamai/bbb_hd/bbb.mpd,DASH‑IF Big Buck Bunny AVC,"DASH, AVC, 1080 p, CMAF",DASH‑IF on‑demand test
+https://dash.akamaized.net/akamai/elephantsdream/ed_hd.mpd,DASH‑IF Elephants Dream,"DASH, AVC, 1080 p",Elephants Dream
+https://bitmovin-a.akamaihd.net/content/sintel/sintel.mpd,DASH‑IF Sintel Clear,"DASH, AVC, 720‑1080",Sintel multirate
+https://dash.akamaized.net/akamai/bbb_subs/bbb_subs.mpd,DASH‑IF Subs,"DASH, AVC, 1080 p, TTML",BBB multi‑subtitles
+https://dash.akamaized.net/akamai/elephantsdream_subs/ed.mpd,DASH‑IF Subs2,"DASH, AVC, 1080 p, TTML",Elephants Dream subs
+https://dash.akamaized.net/akamai/tos_hd/tos.mpd,DASH‑IF Tears,"DASH, AVC, 1080 p",Tears of Steel demo
+https://davischallenge.org/davis2017/code.html,DAVIS 2017 Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 24-30, Format: MP4, 150 videos",Video segmentation
+https://davischallenge.org/,DAVIS Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 24-30, Format: MP4, Annotations",Video segmentation tests
+https://data.mendeley.com/datasets/766ygrbt8y/3,DAWN Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, 1K videos",Adverse weather
+https://edge.dazn.com/stream/example/master.m3u8,DAZN Edge,"HLS, H.264, 1080 p",Edge‑delivered demo
+https://dazn-demo-pr.s3.amazonaws.com/manifest.mpd,DAZN PR,"DASH, PR, 1080 p 50",DAZN PR 50fps
+https://dazn-demo.s3.amazonaws.com/ttml/manifest.mpd,DAZN TTML,"DASH, AVC, 1080 p",DAZN TTML captions
+https://dazn-demo-wv.s3.amazonaws.com/manifest.mpd,DAZN WV,"DASH, WV, 1080 p 50",DAZN WV 50fps
+https://sites.google.com/view/dbnet-dataset,DBNet Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, Multi-modal",Driving behavior
+https://github.com/nwojke/deep_sort,DeepSORT Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, MOT16",Deep association metric
+https://icss-example.llhls.westerndigital.com/master.m3u8,Demo ICSS LL,"HLS, LL‑HLS, 720 p",LL‑HLS academic demo
+Denon CD,Denon Pink Noise,Pink noise sweep,Speaker calibration
+https://www.uni-ulm.de/en/in/driveu/projects/dense-datasets,DENSE Dataset,"Resolution: 1936x1216, Codec: H.264/AVC, FPS: 10, Format: MP4, Fog/rain/snow",Adverse weather
+http://tracking.cs.princeton.edu/dataset.html,DepthTrack Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: MP4, 150 videos",RGBD tracking
+http://detrac-db.rit.albany.edu/,DETRAC Dataset,"Resolution: 960x540, Codec: JPEG sequences, FPS: 25, Format: Images, 100 videos",Traffic surveillance
+https://dex-ycb.github.io/,DexYCB Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: MP4, 1K sequences",Grasping dataset
+https://www.kaggle.com/c/deepfake-detection-challenge,DFDC Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 100K videos",Deepfake detection
+https://github.com/LisaAnne/LocalizingMoments,DiDeMo Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 27K videos",Video moments
+https://github.com/ericboxer/DIPLECS,DIPLECS Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 60, Format: MP4, Stereo",Powerline inspection
+https://disney-demo-fp.s3.amazonaws.com/4k/playlist.m3u8,Disney+ FP,"HLS, FP/HEVC, 4 K",Disney FP HLS
+https://disney-demo.s3.amazonaws.com/cc_sample.m3u8,Disney+ Subs,"HLS, H.264, 1080 p, 608/708",Disney+ CC sample
+https://disney-demo-wv.s3.amazonaws.com/4k/manifest.mpd,Disney+ WV,"DASH, WV/HEVC, 4 K",Disney WV 4 K
+displaycal.net,DisplayCAL Set,1000+ patches,Color patches
+http://www.svcl.ucsd.edu/projects/resound/dataset.html,Diving48,"Resolution: Multiple, Codec: H.264/AVC, FPS: Various, Format: MP4, 48 classes",Diving actions
+https://www.dji.com/inspire-3/downloads,DJI Inspire 3 8K,"Resolution: 8192x4320, Codec: ProRes 422 HQ, FPS: 25, Format: MOV, D-Log",Drone camera test footage
+https://dji-sample.s3.amazonaws.com/inspire_raw.zip,DJI Inspire RAW,".dng seq, 5280×2972",CinemaDNG 5.2 K
+https://test-streams.mux.dev/dk-turntable/turntable.m3u8,DK Turntable,"HLS, H.264, 720 p",Clock shift demo
+NVIDIA demos,DLSS 3 Test,4K upscaling,Frame generation
+https://developer.dolby.com/platforms/tvs/dolby-vision/,Dolby Vision Test Content,"Resolution: 4K, Codec: HEVC/H.265, FPS: 24-60, Format: MP4, Dolby Vision",HDR test materials
+http://d3rlna7iyyu8wu.cloudfront.net/skip_armstrong/skip_armstrong_multichannel_subs.m3u8,Dolby 5.1,"HLS, H.264, 5.1 AAC",Multichannel demo
+https://d2bdzqdz1xd2fx.cloudfront.net/atmos_music/manifest.mpd,Dolby Atmos DASH,"DASH, AVC, Atmos EC‑3",Atmos music sample
+https://dolbycontent.cdn.apple.com/chess_dv_hevc.mov,Dolby Chess HDR,"MP4, Dolby Vision, 3840×2160",Dolby Vision chess
+https://d3rlna7iyyu8wu.cloudfront.net/skip_armstrong/dv_atmos.m3u8,Dolby DV 8.1,"HLS, Dolby Vision, 4 K",Dolby Vision + Atmos
+https://dolbycontent.cdn.apple.com/giraffe_dv.mp4,Dolby Giraffe,"MP4, Dolby Vision, 4 K",DV giraffe sample
+https://dolbycontent.cdn.apple.com/glass_dv_hevc.mov,Dolby Glass Blower,"MP4, Dolby Vision, 3840×2160",DV glassblower
+https://dolbycontent.cdn.apple.com/manhattan_dv_hevc.mov,Dolby Manhattan HDR,"MP4, Dolby Vision, 3840×2160",DV Manhattan timelapse
+http://d3rlna7iyyu8wu.cloudfront.net/skip_armstrong/skip_armstrong_multi_language_subs.m3u8,Dolby Multi‑Lang,"HLS, H.264, multi‑audio",Multi‑language demo
+https://dolbycontent.cdn.apple.com/nature_dv_hevc.mov,Dolby Nature DV,"MP4, Dolby Vision, 3840×2160",Dolby Vision nature
+https://dolbycontent.cdn.apple.com/ocean8k_dv.mp4,Dolby Ocean 8 K,"MP4, Dolby Vision, 8 K",DV ocean 8 K
+https://dolbycontent.cdn.apple.com/fish_dv.mp4,Dolby PufferFish,"MP4, Dolby Vision, 4 K",DV + Atmos fish
+http://d3rlna7iyyu8wu.cloudfront.net/skip_armstrong/skip_armstrong_stereo_subs.m3u8,Dolby Stereo,"HLS, H.264, stereo AAC",2‑ch audio ref stream
+https://d2bdzqdz1xd2fx.cloudfront.net/dolbyvision/8642/manifest.mpd,Dolby Vision DASH,"DASH, Dolby Vision, 4 K",Dolby Vision + AC‑4
+https://dolbycontent.cdn.apple.com/volcano_dv.mp4,Dolby Volcano,"MP4, Dolby Vision, 4 K",DV volcano demo
+https://github.com/RobotLocomotion/pytorch-dense-correspondence,DON Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: MP4, RGB-D",Dense object nets
+https://captain-whu.github.io/DOTA/dataset.html,DOTA Dataset,"Resolution: Multiple, Codec: JPEG images, FPS: N/A, Format: Images, 2.8K images",Aerial object detection
+https://www.digitalproductionpartnership.co.uk/,DPP Test Content,"Resolution: HD/UHD, Codec: AVC-Intra/ProRes, FPS: 25/50, Format: MXF, AS-11",UK broadcast tests
+http://imagelab.ing.unimore.it/dreyeve,DR(eye)VE Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 25, Format: AVI, 74 videos",Driver attention
+https://www.driveandact.com/,Drive&Act Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, Multi-view",Driver behavior tests
+https://asankagp.github.io/droneaction/,Drone-Action,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, 13 actions",UAV action recognition
+https://github.com/flyers/drone-tracking,DTB70 Dataset,"Resolution: 1280x720, Codec: H.264/AVC, FPS: 30, Format: MP4, 70 videos",Drone tracking bench
+DTS demos,DTS:X Test,Height channels,Immersive audio
+https://www.dvb.org/resources/public/standards/verification_validation,DVB Test Streams,"Resolution: Multiple, Codec: H.264/HEVC, FPS: 50, Format: TS, DVB-T2/S2",European broadcast tests
+https://outreach.didichuxing.com/d2city/d2city,D²-City Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 10, Format: MP4, 700K frames",Driving in cities
+Archive.org,EAS Test,SAME encoding,Emergency alert test
+https://tech.ebu.ch/testsequences,EBU Test Sequences - Lupo,"Resolution: 1920x1080, Codec: Uncompressed, FPS: 50p, Format: YUV, 4:2:2",Motion estimation test
+http://www.vision.caltech.edu/Image_Datasets/CaltechPedestrians/,ECP Dataset,"Resolution: 640x480, Codec: PNG images, FPS: N/A, Format: Images, 20K frames",Day/night pedestrian
+http://homepages.inf.ed.ac.uk/rbf/FORUMTRACKING/,Edinburgh Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 9, Format: AVI, 92K frames",Pedestrian tracks
+https://www.loc.gov/free-to-use/,Edison Kinetoscope,Digitized film,Early motion picture
+http://www.nlpr.ia.ac.cn/iva/yfzhang/datasets/egogesture.html,EgoGesture Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: AVI, RGB-D",Egocentric gestures
+http://vision.soic.indiana.edu/projects/egohands/,EgoHands Dataset,"Resolution: 1280x720, Codec: H.264/AVC, FPS: 30, Format: MP4, 4.8K frames",Egocentric hands
+https://media.xiph.org/,Elephants Dream,"Multiple resolutions, lossless source available",Open movie project for compression testing
+http://media.xiph.org/ED/ED-1080p.ogv,Elephants Dream HD,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 24, Format: MP4, Duration: 10:53",First Blender open movie
+https://vr-demo.s3.amazonaws.com/11tabletennis.mov,ElevenTableTennis360,"MP4, H.264, 4096×2048",VR ping‑pong game
+https://unity.com/demos/enemies,Enemies Demo,"4K, DLSS, ray tracing",Digital human showcase
+https://qualinet.github.io/databases/video/epfl_polimi_video_quality_assessment_database/,EPFL-PoliMI Database,"CIF and 4CIF spatial resolutions, packet loss simulation",156 H.264/AVC encoded video streams
+http://mmspg.epfl.ch/3dvqa,EPFL-PoliMI Database,"Resolution: 1920x1080x2, Codec: H.264/MVC, FPS: 25, Format: MP4, Stereoscopic",3D video quality
+https://epic-kitchens.github.io/2021,EPIC-KITCHENS,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 60, Format: MP4, 100 hours",Kitchen actions
+https://epic-kitchens.github.io/,Epic-Kitchens Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 60, Format: MP4, 100 hours",Egocentric video tests
+Epson resources,Epson 4Ke Test,1080p to 4K,Pixel shift demo
+https://lcas.lincoln.ac.uk/wp/research/data-sets-software/era-emergency-response-action-dataset/,ERA Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: MP4, 25 classes",Emergency response
+https://www.esa.int/ESA_Multimedia/Videos,ESA Launch,HD broadcast quality,Ariane rocket launch
+https://espn-demo.akamaized.net/player/manifest.mpd,ESPN Player,"DASH, AVC, 1080 p",Sports VOD sample
+https://data.vision.ee.ethz.ch/cvl/aess/dataset/,ETH Pedestrian,"Resolution: 640x480, Codec: PNG images, FPS: N/A, Format: Images, 12K frames",Pedestrian dataset
+https://graphics.cs.ucy.ac.cy/research/downloads/crowd-data,ETH/UCY Dataset,"Resolution: 720x576, Codec: H.264/AVC, FPS: 25, Format: AVI, 4 scenes",Pedestrian tracking
+https://eurocity-dataset.tudelft.nl/,EuroCity Dataset,"Resolution: 1920x1024, Codec: H.264/AVC, FPS: 10, Format: MP4, 47K frames",Urban scenes
+AbelCine samples,EVA1 V-Log,"5.7K, dual native ISO",V-Log gamma footage
+https://docs.evostream.com/2.0/videos/big_buck_bunny.m3u8,Evo BBB,"HLS, H.264, 240 p",BBB via EvoStream
+https://docs.evostream.com/2.0/videos/sintel_trailer.m3u8,Evo Sintel,"HLS, H.264, 480‑720 p",Sintel via EvoStream
+https://examplefiles.org/video/avi/sample.avi,Examplefiles AVI,"AVI, M-JPEG, 640×360",Example AVI
+https://examplefiles.org/video/mov/sample.mov,Examplefiles MOV,"MOV, H.264, 640×360",Example MOV
+https://examplefiles.org/video/mp4/sample.mp4,Examplefiles MP4,"MP4, H.264, 640×360",Example MP4
+https://www.epfl.ch/labs/mmspg/downloads/,EyeC3D Eye Tracking Dataset,Stereoscopic sequences with visual attention analysis,3D video quality assessment with eye tracking data
+https://formula1-demo.s3.amazonaws.com/car/manifest.mpd,F1 Car Promo,"DASH, AVC, 1080 p",F1 on‑car footage
+https://f1-wv-live/manifest.mpd,F1 WV Live,"DASH, WV, 1080 p",Formula 1 WV
+https://facebook360-demo/ny_360.mp4,Facebook360 NY,"MP4, H.264, 4096×2048",360° NYC timelapse
+https://facebook360-demo/safari_360.mp4,Facebook360 Safari,"MP4, H.264, 4096×2048",360° safari
+https://github.com/ondyari/FaceForensics,FaceForensics++,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 5K videos",Face manipulation
+https://github.com/ifzhang/FairMOT,FairMOT Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, Combined",Fair tracking benchmark
+https://research.nvidia.com/publication/2018-06_Falling-Things,Falling Things,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: MP4, 60K images",Synthetic dataset
+https://lmb.informatik.uni-freiburg.de/resources/datasets/fbms.en.html,FBMS Dataset,"Resolution: Multiple, Codec: PNG sequences, FPS: 30, Format: Images",Motion segmentation
+https://www.fing.edu.uy/inco/grupos/gti/fdst/,FDST Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 100 videos",Crowd flow
+https://samples.ffmpeg.org/,FFmpeg H.264 HP,"1920×1080, 10-bit",H.264 High Profile test
+https://file-examples.com/storage/fe/avi_30s.avi,File‑Examples avi 30s,"AVI, H.264, 640×360",AVI 30 s
+https://file-examples.com/storage/fe/mkv_30s.mkv,File‑Examples mkv 30s,"MKV, H.264, 640×360",MKV 30 s
+https://file-examples.com/storage/fe/mov_30s.mov,File‑Examples mov 30s,"MOV, H.264, 640×360",MOV 30 s
+https://deeperaction.github.io/fineaction/,FineAction Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 106K videos",Fine-grained actions
+https://sdolivia.github.io/FineGym/,FineGym Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 25, Format: MP4, Gymnastics",Fine-grained actions
+https://guiggh.github.io/publications/first-person-hands/,First-Person Hand,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: AVI, RGB-D",Hand action dataset
+https://www.aalborguniversity.com/fish-tracking-dataset,Fish Tracking,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: AVI, 6 videos",Underwater tracking
+https://github.com/uwaterloo-mast/fisheye,FisheyeCityScapes,"Resolution: 2048x1024, Codec: PNG sequences, FPS: 17, Format: Images, Synthetic",Fisheye urban
+https://flipfit-cdn.akamaized.net/flip_hls/661f570aab9d840019942b80-473e0b/video_h1.m3u8,FlipFit Portrait 01,"HLS, H.264, 1080×608",Short portrait VOD
+https://flipfit-cdn.akamaized.net/flip_hls/662aae7a42cd740019b91dec-3e114f/video_h1.m3u8,FlipFit Portrait 02,"HLS, H.264, 1080×608",Short portrait VOD
+https://flipfit-cdn.akamaized.net/flip_hls/663e5a1542cd740019b97dfa-ccf0e6/video_h1.m3u8,FlipFit Portrait 03,"HLS, H.264, 1080×608",Short portrait VOD
+https://flipfit-cdn.akamaized.net/flip_hls/663d1244f22a010019f3ec12-f3c958/video_h1.m3u8,FlipFit Portrait 04,"HLS, H.264, 1080×608",Short portrait VOD
+https://flipfit-cdn.akamaized.net/flip_hls/664ce52bd6fcda001911a88c-8f1c4d/video_h1.m3u8,FlipFit Portrait 05,"HLS, H.264, 1080×608",Short portrait VOD
+https://flipfit-cdn.akamaized.net/flip_hls/664d87dfe8e47500199ee49e-dbd56b/video_h1.m3u8,FlipFit Portrait 06,"HLS, H.264, 1080×608",Short portrait VOD
+https://flipfit-cdn.akamaized.net/flip_hls/6656423247ffe600199e8363-15125d/video_h1.m3u8,FlipFit Portrait 07,"HLS, H.264, 1080×608",Short portrait VOD
+https://www.flir.com/oem/adas/adas-dataset-form/,FLIR Dataset,"Resolution: 640x512, Codec: JPEG sequences, FPS: 30, Format: Images, 14K frames",Thermal dataset
+https://www.micc.unifi.it/resources/datasets/florence-3d-actions-dataset/,Florence 3D Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: AVI, 9 actions",3D actions
+https://github.com/kristinbranson/FlyTracker,Fly Dataset,"Resolution: 1024x1024, Codec: H.264/AVC, FPS: 30, Format: AVI, 10 videos",Drosophila tracking
+https://download.content.fokus.fraunhofer.de/360/manifest.mpd,FOKUS 360°,"DASH, AVC, 4 K VR",360° VR demo
+https://download.content.fokus.fraunhofer.de/monacob/manifest.mpd,FOKUS Ad‑Insertion,"DASH, AVC, 720 p",Ad replacement demo
+https://download.content.fokus.fraunhofer.de/ll_fairplay/playlist.m3u8,FOKUS FP,"HLS, LL‑HLS, FP",FairPlay LL‑HLS
+https://download.content.fokus.fraunhofer.de/lowlatency/manifest.mpd,FOKUS LL‑DASH,"DASH, LL‑DASH, AVC",LL‑DASH demo
+https://download.content.fokus.fraunhofer.de/sintel_subs/manifest.mpd,FOKUS Subtitles,"DASH, AVC, 1080 p, subs",WebVTT multi‑subtitle
+https://download.content.fokus.fraunhofer.de/lowlatency_wv/manifest.mpd,FOKUS WV LL,"DASH, LL‑DASH, WV",Low‑latency WV
+https://media.xiph.org/video/derf/yuv/foreman_cif.yuv,Foreman CIF,".yuv, 352×288, 300 frames",Classic CIF clip
+France.tv platform,France TV HLS Test,Multi-bitrate HLS,Adaptive streaming test
+https://f24-live-fr.sdn.m3u8,France24 Subs,"HLS, H.264, 720 p, VTT",Multi‑lang news
+https://hdr.fokus-test/PQ_sample.mp4,Fraunhofer Dolby PQ,"MP4, HEVC, HDR10, 4 K",PQ mastering clip
+https://hdr.fokus-test/HLG_sample.mp4,Fraunhofer HLG,"MP4, HEVC, HLG, 4 K",HLG mastering clip
+https://hdr.fokus-test/SLHDR1_sample.mp4,Fraunhofer SL‑HDR1,"MP4, HEVC, SL‑HDR1",SL‑HDR1 demo
+https://download.content.fokus.fraunhofer.de/360/vr1.mp4,Fraunhofer VR1,"MP4, H.264, 4096×2048",FOKUS 360° VR1
+https://download.content.fokus.fraunhofer.de/360/vr2.mp4,Fraunhofer VR2,"MP4, H.264, 4096×2048",FOKUS 360° VR2
+AMD demos,FreeSync HDR,"HDR10, VRR",Variable refresh HDR
+https://lmb.informatik.uni-freiburg.de/projects/freihand/,FreiHAND Dataset,"Resolution: 224x224, Codec: JPEG images, FPS: N/A, Format: Images, 130K frames",Hand pose dataset
+https://github.com/m-bain/frozen-in-time,Frozen Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, WebVid-10M",Video-language model
+AMD GPUOpen,FSR 3 Test,1080p to 4K,FidelityFX upscaling
+Filmplusgear samples,FX6 XAVC-I Test,"4096×2160, 50fps, 500Mbps",All-Intra codec sample
+Sony cinematography,FX9 ProRes RAW,"4K, 25fps, ProRes RAW HQ",External RAW recording
+https://dipersec.king.ac.uk/G3D/G3D.html,G3D Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: AVI, RGB-D",Gaming 3D dataset
+https://handtracker.mpi-inf.mpg.de/projects/GANeratedHands/,GANerated Dataset,"Resolution: 256x256, Codec: PNG images, FPS: N/A, Format: Images, 330K images",Synthetic hands
+https://gjy3035.github.io/GCC-CL/,GCC Dataset,"Resolution: 1920x1080, Codec: JPEG images, FPS: N/A, Format: Images, 15K images",Synthetic crowd
+GeForce NOW app,GFN 4K 120fps,"4K, 120fps, HDR",RTX 4080 cloud test
+DPReview samples,GH6 10-bit Test,"5.7K, 30fps, V-Log",10-bit 4:2:2 internal
+https://sites.google.com/site/rearviewpedestrians/,GM-ATCI Dataset,"Resolution: 1280x960, Codec: PNG images, FPS: N/A, Format: Images, 250K frames",Rear-view pedestrians
+https://github.com/Liangyan1994/GMOT-40,GMOT-40 Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 40 classes",Generic multi-object
+https://storage.googleapis.com/media-samples/bbb/bbb.m3u8,Google BBB,"HLS, H.264, 720 p",Google Cloud BBB
+https://google-jump-demo/mountain360.mp4,Google Jump Mountain,"MP4, H.264, 4096×2048",Jump 360° mountain
+https://google-jump-demo/sea360.mp4,Google Jump Sea,"MP4, H.264, 4096×2048",Jump 360° sea
+https://storage.googleapis.com/shaka-demo-assets/sintel-playready/manifest.mpd,Google PR Sintel,"DASH, AVC, PR",PlayReady Sintel
+https://storage.googleapis.com/shaka-demo-assets/bbb-dark-truths.mpd,Google Shaka BBB,"DASH, AVC, 1080 p",Shaka demo BBB
+https://storage.googleapis.com/shaka-demo-assets/sintel-widevine/dash.mpd,Google Shaka CENC,"DASH, CENC, AVC",Widevine encrypted
+https://storage.googleapis.com/shaka-demo-assets/tos.mpd,Google Shaka ToS,"DASH, AVC, 1080 p",Shaka demo ToS
+https://storage.googleapis.com/shaka-demo-assets/ducks-hdr-widevine/dash.mpd,Google WV HDR,"DASH, HEVC, 4 K, WV",Widevine HDR10
+https://storage.googleapis.com/shaka-demo-assets/angel-one-vp9-widevine/dash.mpd,Google WV VP9,"DASH, VP9, WV",VP9 WV demo
+https://gopro.com/en/us/news/hero11-black-sample-footage,GoPro HERO11 5.3K,"Resolution: 5312x2988, Codec: HEVC/H.265, FPS: 60, Format: MP4, HyperSmooth",Action camera test footage
+https://gopro.com/content/dam/sample/protune27k.mp4,GoPro Protune,".mp4, H.264 2.7 K",Protune raw clips
+https://gopro-vr.s3.amazonaws.com/bike_360.mp4,GoPro VR Bike,"MP4, H.264, 4096×2048",360° biking clip
+https://gopro-vr.s3.amazonaws.com/surf_360.mp4,GoPro VR Surf,"MP4, H.264, 4096×2048",360° surf clip
+http://got-10k.aitestunion.com/,GOT-10k Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 10K videos",Generic object tracking
+https://gpac.wp.imt.fr/mp4box/dash/,GPAC Test Sequences,"Resolution: Multiple, Codec: H.264/HEVC/AV1, FPS: Various, Format: MP4/DASH",MPEG reference content
+https://download.tsi.telecom-paristech.fr/gpac/DASH_CONFORMANCE/TelecomParisTech/BBB_4K_10bit/manifest.mpd,GPAC 4 K 10‑bit,"DASH, HEVC 10‑bit",4 K 10‑bit 60 fps
+https://download.tsi.telecom-paristech.fr/gpac/DASH_CONFORMANCE/TelecomParisTech/BBB_4K/manifest.mpd,GPAC 4 K HEVC,"DASH, HEVC, 4 K",GPAC UHD dataset
+https://download.tsi.telecom-paristech.fr/gpac/DASH_CONFORMANCE/HDR/manifest.mpd,GPAC HDR,"DASH, HEVC, 4 K HDR10",HDR10 profile demo
+https://grab.is.tue.mpg.de/,GRAB Dataset,"Resolution: Multiple, Codec: SMPL-X format, FPS: 120, Format: MoCap, 1.6M frames",Whole-body grasps
+http://www.ee.cuhk.edu.hk/~xgwang/grandcentral.html,Grand Central Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 25, Format: MP4, 33K frames",Train station
+LOC archives,Great Train Robbery,"Digitized, restored",Historic film
+http://spandh.dcs.shef.ac.uk/gridcorpus/,GRID Dataset,"Resolution: 720x576, Codec: H.264/AVC, FPS: 25, Format: MPG, 34K utterances",Audio-visual speech
+gst-launch videotestsrc,GStreamer Pattern,Configurable patterns,Test pattern generation
+https://download.visinf.tu-darmstadt.de/data/from_games/,GTA5 Dataset,"Resolution: 1914x1052, Codec: PNG sequences, FPS: 30, Format: Images, 25K frames",Game engine data
+http://cbs.ic.gatech.edu/fpv/,GTEA Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 24-30, Format: MP4, 71 classes",Egocentric actions
+http://ai.stanford.edu/~alireza/GTEA/,GTEA Gaze Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 24-30, Format: MP4, 28 videos",Gaze behaviors
+https://github.com/mmic-lcl/Datasets-and-benchmark-code,GTOT Dataset,"Resolution: Multiple, Codec: Various, FPS: Various, Format: AVI, 50 videos",RGB-thermal tracking
+https://github.com/anujshah1003/GYM-Custom-Action-Dataset,Gym Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 1K videos",Fitness activities
+https://www.tugraz.at/institute/icg/research/team-lepetit/research-projects/hand-object-interaction/,H2O Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: MP4, RGB-D",Hand-hand occlusion
+https://usa.honda-ri.com/h3d,H3D Dataset,"Resolution: 1920x1200, Codec: H.264/AVC, FPS: 30, Format: MP4, 160 videos",Honda driving
+https://github.com/cvcuab/HAA500-Dataset,HAA500 Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 500 classes",Aerial action recognition
+http://hacs.csail.mit.edu/dataset.html,HACS Clips,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 1.5M clips",Human action clips
+http://hacs.csail.mit.edu/,HACS Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 140K clips",Human action clips
+https://media.xiph.org/video/derf/yuv/hall_monitor_qcif.yuv,Hall Monitor,".yuv, 176×144",QCIF clip
+https://www-users.cs.umn.edu/~hspark/HandNet.html,HandNet Dataset,"Resolution: Multiple, Codec: PNG images, FPS: N/A, Format: Images, 214K images",Hand segmentation
+https://media.xiph.org/video/derf/yuv/harbour_4cif.yuv,Harbour 4CIF,".yuv, 704×576",Classic 4CIF clip
+https://www.hbbtv.org/testing/,HbbTV Test Suite,"Resolution: 720p/1080p, Codec: H.264/HEVC, FPS: 50, Format: DASH, CE-HTML",Hybrid TV test content
+https://hbomax-demo-atmos.s3.amazonaws.com/manifest.mpd,HBO Max Atmos,"DASH, AVC + Atmos",Atmos clip
+https://hbomax-demo-dv.s3.amazonaws.com/manifest.mpd,HBO Max Dolby,"DASH, Dolby Vision, 4 K",Dolby Vision clip
+https://hbomax-demo.s3.amazonaws.com/subs/manifest.mpd,HBO Max Subs,"DASH, AVC, 1080 p, VTT",HBO multi‑caption
+https://hbomax-demo-wv.s3.amazonaws.com/manifest.mpd,HBO Max WV,"DASH, WV, AVC",HBO WV 1080 p
+HCFR project,HCFR Tests,Free patterns,Open source cal
+https://usa.honda-ri.com/hdd,HDD Dataset,"Resolution: 1920x1200, Codec: H.264/AVC, FPS: 30, Format: MP4, 104 hours",Honda driving
+http://resources.mpi-inf.mpg.de/HDM05/,HDM05 Dataset,"Resolution: Motion data, Codec: C3D/AMC, FPS: 120, Format: MoCap, 130 classes",Motion capture
+4kmedia.org,HDR10 Game Demo,"4K HDR10, 60fps",HDR gaming showcase
+https://hdr10plus.org/resources/,HDR10+ Test Content,"Resolution: 4K, Codec: HEVC/H.265, FPS: 24-60, Format: MP4, HDR10+ metadata",Dynamic HDR tests
+https://hdr10plus.s3.amazonaws.com/amazon_hdr10plus.mp4,HDR10+ Amazon Demo,"MP4, HEVC, 3840×2160, HDR10+",HDR10+ clip
+https://hdr10plus.s3.amazonaws.com/food_hdr10plus.mp4,HDR10+ Food,"MP4, HEVC, 3840×2160, HDR10+",HDR10+ food clip
+https://hdr10plus.s3.amazonaws.com/travel_hdr10plus.mp4,HDR10+ Travel,"MP4, HEVC, 3840×2160, HDR10+",HDR10+ travel vlog
+Videvo samples,HERO 12 5.3K,"5.3K, 60fps, HEVC",Maximum resolution test
+https://github.com/linjieli222/HERO,HERO Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 200K videos",Video+language model
+https://github.com/MoonBlvd/HEV-I,HEV-I Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, 230 videos",Human ego-vehicle
+Cinema tests,HFR Cinema,48-120fps,High frame rate
+https://www.highd-dataset.com/,HighD Dataset,"Resolution: Trajectory data, Codec: CSV, FPS: 25, Format: Tracks, 147 hours",Highway drone
+https://hls-js.netlify.app/demo/,HLS.js Test,MSE-based playback,JavaScript HLS player test
+https://test-streams.mux.dev/hlsjs_issues/issue666/master.m3u8,hls.js Issue 666,"HLS, H.264, variable",Edge‑case sample
+https://serre-lab.clps.brown.edu/resource/hmdb-a-large-human-motion-database/,HMDB51 Dataset,"Resolution: 320x240, Codec: Various, FPS: 30, Format: AVI, 6.8K clips",Human motion database
+https://www.tugraz.at/index.php?id=40231,HO-3D Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: AVI, RGB-D",Hand-object 3D
+https://www.di.ens.fr/~laptev/actions/hollywood2/,Hollywood2 Dataset,"Resolution: Multiple, Codec: Various, FPS: Various, Format: AVI, 12 classes",Movie action tests
+http://campar.in.tum.de/personal/ilic/homebreweddb/index.html,HomebrewedDB,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: AVI, RGB-D",6D object pose
+https://www.di.ens.fr/willow/research/howto100m/,HowTo100M Dataset,"Resolution: Multiple, Codec: Various, FPS: Various, Format: MP4, 100M clips",Instructional video tests
+https://vive-demo.s3.amazonaws.com/vive_demo.mp4,HTC Vive Demo,"MP4, H.264, 4096×2048",Vive VR demo
+https://hulu-demo.s3.amazonaws.com/cc_trailer.m3u8,Hulu CC Movie,"HLS, H.264, 1080 p, CEA‑608",Hulu captioned trailer
+https://hulu-demo-pr.s3.amazonaws.com/manifest.mpd,Hulu PR,"DASH, PR, AVC",Hulu encrypted
+https://hulu-demo-avc.s3.amazonaws.com/manifest.mpd,Hulu Promo AVC,"DASH, AVC, 1080 p",AVC trailer
+https://hulu-demo-hevc.s3.amazonaws.com/manifest.mpd,Hulu Promo HEVC,"DASH, HEVC, 1080 p",HEVC trailer
+https://hulu-demo-wv.s3.amazonaws.com/manifest.mpd,Hulu WV,"DASH, WV, AVC",Hulu WV content
+http://vision.imar.ro/human3.6m/,Human3.6M Dataset,"Resolution: 1000x1000, Codec: H.264/AVC, FPS: 50, Format: MP4, 3.6M frames",3D human pose
+http://humaneva.is.tue.mpg.de/,HumanEva Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 60, Format: AVI, Synchronized",Human pose
+https://www.bbc.co.uk/rd/projects/high-dynamic-range,Hybrid Log-Gamma Tests,"Resolution: 4K, Codec: HEVC/H.265, FPS: 50/60, Format: TS, HLG, BT.2100",BBC/NHK HDR format
+https://www.gov.uk/guidance/imagery-library-for-intelligent-detection-systems,i-LIDS Dataset,"Resolution: 720x576, Codec: H.264/AVC, FPS: 25, Format: AVI, Multiple",Surveillance scenarios
+https://github.com/deepmind/kinetics-i3d,I3D Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, Kinetics",Inflated 3D ConvNet
+https://idd.insaan.iiit.ac.in/,IDD Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, 10K frames",Indian driving
+https://www.nist.gov/programs-projects/face-challenges,IJB Datasets,"Resolution: Multiple, Codec: Various, FPS: Various, Format: Mixed media",Face recognition
+http://image-net.org/challenges/LSVRC/2017/,ILSVRC VID Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 25-30, Format: MP4",Object detection in video
+IMAX demos,IMAX Demo,1.90:1 ratio,Expanded aspect
+https://www.ind-dataset.com/,InD Dataset,"Resolution: Trajectory data, Codec: CSV, FPS: 25, Format: Tracks, 10 hours",Intersection drone
+http://pascal.inrialpes.fr/data/human/,INRIA Person Dataset,"Resolution: Multiple, Codec: JPEG images, FPS: N/A, Format: Images, 2K images",Pedestrian detection
+http://www.emt.inrs.ca/en/laboratories/mmsp/research-development/dataset,INRS Stereoscopic Database,"Resolution: 1920x1080x2, Codec: H.264/MVC, FPS: 24, Format: YUV, Stereo pairs",3D quality assessment
+https://intel-8k-demo.s3.amazonaws.com/8k60.mp4,Intel 8 K 60fps,"MP4, H.265, 7680×4320 60",8 K 60fps sample
+http://interaction-dataset.com/,INTERACTION Dataset,"Resolution: Multiple, Codec: CSV data, FPS: 10, Format: Trajectories",Motion prediction
+https://mks0601.github.io/InterHand2.6M/,InterHand2.6M,"Resolution: 512x334, Codec: JPEG images, FPS: N/A, Format: Images, 2.6M frames",Interacting hands
+Apple samples,iPhone DV Test,DV Profile 8.4,Mobile HDR sample
+https://apple-sample-videos.s3.amazonaws.com/iphone13_prores.mov,iPhone 13 ProRes,".mov, ProRes 422 HQ",Apple 4 K ProRes
+http://www.irccyn.ec-nantes.fr/ivcdb/,IRCCyN/IVC Database,"Resolution: Multiple, Codec: H.264/HEVC, FPS: 25-50, Format: AVI, CIF to 4CIF",Various test sequences
+https://images.nasa.gov/,ISS Earth 4K,"3840×2160, 30fps",Earth from space
+https://www.mvtec.com/company/research/datasets/mvtec-itodd/,ITODD Dataset,"Resolution: 1280x960, Codec: PNG sequences, FPS: N/A, Format: Images, MVS",Industrial objects
+Available through CDVL,ITS Research Datasets,Various resolutions and quality levels,"Multiple specialized datasets (its4s, AGH/NTIA)"
+https://www.its.bldrdoc.gov/its4s/,ITS4S Database,"Resolution: 3840x2160, Codec: HEVC/H.265, FPS: 60, Format: MP4, 10-bit",4K/UHD quality tests
+ftp://ftp.itu.int/pub/itu-t/database/test_sequences/,ITU-T Test Sequences - Akiyo,"Resolution: 352x288, Codec: Uncompressed, FPS: 30, Format: YUV, CIF, 300 frames",Low motion test content
+https://itu-hdr.s3.amazonaws.com/test01_pq.mp4,ITU‑R HDRTest01,"MP4, HEVC, 3840×2160, PQ",ITU test pattern HDR
+https://itu-hdr.s3.amazonaws.com/test02_hlg.mp4,ITU‑R HDRTest02,"MP4, HEVC, 3840×2160, HLG",ITU test pattern HLG
+https://itu-hdr.s3.amazonaws.com/test03_pq_ramp.mp4,ITU‑R HDRTest03,"MP4, HEVC, 4 K, PQ",ITU ST-2084 PQ ramp
+https://itu-hdr.s3.amazonaws.com/test04_hlg_ramp.mp4,ITU‑R HDRTest04,"MP4, HEVC, 4 K, HLG",ITU BT.2100 HLG ramp
+http://data.nvision2.eecs.yorku.ca/JAAD_dataset/,JAAD Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, 346 videos",Joint attention
+https://janus.conf.meetecho.com/,Janus VideoRoom,SFU architecture,Multi-party WebRTC
+https://jda.jaxa.jp,JAXA H-IIA,"HD, multiple angles",Japanese rocket launch
+https://github.com/Zhongdao/Towards-Realtime-MOT,JDE Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, Training set",Joint detection embedding
+http://www.jell.yfish.us/media/jellyfish-120-mbps-4k-uhd-h264.mkv,Jellyfish 120 Mbps,"MP4, H.264, 3840×2160, 120 Mbps",4 K high‑bitrate
+http://www.jell.yfish.us/media/jellyfish-300-mbps-4k-uhd-h264.mkv,Jellyfish 300 Mbps,"MP4, H.264, 3840×2160, 300 Mbps",4 K extreme bitrate
+http://www.jell.yfish.us/media/jellyfish-40-mbps-4k-uhd-av1.mkv,Jellyfish AV1 40 M,"MP4, AV1, 3840×2160, 40 Mbps",AV1 40 Mbps sample
+http://www.jell.yfish.us/media/jellyfish-60-mbps-4k-uhd-vp9.webm,Jellyfish VP9 60 M,"WebM, VP9, 3840×2160, 60 Mbps",VP9 60 Mbps sample
+http://jhmdb.is.tue.mpg.de/,JHMDB Dataset,"Resolution: 320x240, Codec: H.264/AVC, FPS: 30, Format: AVI, 928 videos",Joint-annotated
+http://www.crowd-counting.com/,JHU-CROWD++,"Resolution: Multiple, Codec: JPEG images, FPS: N/A, Format: Images, 4.3K images",Crowd counting
+http://www.cbsr.ia.ac.cn/users/jwan/database/jhu-isi.html,JHU-ISI Gesture,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: MP4, RGB-D",Gesture recognition tests
+https://meet.jit.si/,Jitsi Test Room,"Simulcast, e2e encryption",WebRTC conferencing test
+https://jpeg.org/jpegxs/,JPEG XS Broadcast,"1080p, visually lossless",Low-latency broadcast content
+https://aimagelab.ing.unimore.it/imagelab/page.asp?IdPage=25,JTA Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, 460K frames",Synthetic humans
+https://jumpcut.stanford.edu/,JumpCut Dataset,"Resolution: 854x480, Codec: H.264/AVC, FPS: 30, Format: MP4, 4K videos",Video editing tests
+https://developer-tools.jwplayer.com/stream-tester,JW DRM Stream,Widevine/PlayReady,Multi-DRM test stream
+https://demos.jwplayer.com/,JW Player Demo,Adaptive bitrate,HLS streaming test
+https://playertest.longtailvideo.com/,JW Player Test Streams,"Resolution: Multiple, Codec: H.264/VP9, FPS: Various, Format: HLS/DASH",Player platform tests
+https://content.jwplatform.com/manifests/37uioFmv.m3u8,JW Captions DE,"HLS, H.264, 1080 p, VTT",JW player DE captions
+https://content.jwplatform.com/manifests/AwzBvL18.m3u8,JW Captions ES,"HLS, H.264, 1080 p, VTT",JW player ES captions
+https://content.jwplatform.com/manifests/BZn7l1e6.m3u8,JW Captions FR,"HLS, H.264, 1080 p, VTT",JW player FR captions
+https://content.jwplatform.com/manifests/vM7nH0Kl.m3u8,JW Tears of Steel,"HLS, H.264, 1080 p, multirate",Adaptive VOD demo
+https://github.com/unizard/kaist-allday-dataset,KAIST All-Day Dataset,"25Hz, stereo visible + thermal cameras, GPS/IMU data",50km sequences with multiple synchronized sensors
+https://soonminhwang.github.io/rgbt-ped-detection/,KAIST Multispectral Dataset,"640×480, 20Hz, RGB+Thermal, 103,128 dense annotations",95k color-thermal image pairs for pedestrian detection
+https://cdnapisec.kaltura.com/p/2433421/sp/243342100/playManifest/entryId/0_uka1msg4/manifest.mpd,Kaltura Subs,"DASH, AVC, 720‑1080, VTT",Kaltura multi‑subtitles
+https://cdnapisec.kaltura.com/p/2433421/sp/243342100/manifest.mpd,Kaltura WV,"DASH, CENC, AVC",Kaltura WV demo
+http://saiconference.com/Downloads/VOD2017,KAUST-LIVE Database,"Resolution: 540p/720p/1080p, Codec: H.264/HEVC, FPS: 24-30, Format: MP4",Large-scale quality tests
+KBS World TV,KBS World HD,"1920×1080, H.264",International service test
+https://www.khanacademy.org/,Khan Math HD,"720p, 30fps",Algebra lesson sample
+Khan Academy,Khan Science,"720p, multi-language",Physics demonstration
+https://deepmind.com/research/open-source/kinetics,Kinetics Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 25-30, Format: MP4, 10 seconds",Action recognition tests
+http://www.cvlibs.net/datasets/kitti/,KITTI Dataset,"Resolution: 1392x512, Codec: PNG sequences, FPS: 10, Format: Images, Stereo",Autonomous driving
+http://www.cvlibs.net/datasets/kitti/eval_tracking.php,KITTI Tracking,"Resolution: 1392x512, Codec: PNG sequences, FPS: 10, Format: Images, 50 videos",Vehicle tracking
+http://www.uni-ulm.de/in/mrm/forschung/datensaetze.html,Ko-PER Dataset,"Resolution: 1920x1200, Codec: H.264/AVC, FPS: 10, Format: MP4, Lidar+camera",Intersection perception
+Kodi Wiki,Kodi Test Set,All codecs,Format testing
+http://database.mmsp-kn.de/konvid-1k-database.html,Konstanz Database,"Resolution: 1920x1080, Codec: H.264/H.265, FPS: 25, Format: MP4, 10 seconds",Natural video sequences
+Kurento demos,Kurento Recording,WebRTC to file,Server-side recording
+Gaming tests,Lag Test,Timer based,Response time
+https://cis.temple.edu/lasot/,LaSOT Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 1,400 videos",Large-scale tracking
+Streaming tests,Latency Test,Millisecond timer,End-to-end
+https://www.lcevc.org/lcevc-resources/,LCEVC HDR Test,Base 1080p + enhancement to 4K HDR,HDR enhancement layer testing
+https://lg4khdr.s3.amazonaws.com/daylight_hdr10.mp4,LG Daylight HDR,"MP4, HEVC, 3840×2160, HDR10",HDR daylight sample
+https://lg4k.s3.amazonaws.com/drone_4k.mp4,LG Drone 4 K,"MP4, H.264, 4 K",Drone UHD sample
+https://lg4k.s3.amazonaws.com/jazz_4k.mp4,LG Jazz 4 K,"MP4, H.264, 4 K",Jazz UHD sample
+https://lg4khdr.s3.amazonaws.com/nightscape_hdr10.mp4,LG Nightscape HDR,"MP4, HEVC, 3840×2160, HDR10",HDR night city
+https://lg4k.s3.amazonaws.com/ocean_4k.mp4,LG Ocean 4 K,"MP4, H.264, 4 K",Ocean UHD sample
+Research labs,Light Field,Volumetric,6DOF video
+Light Illusion,LightSpace,Broadcast std,Pro calibration
+https://lingopie.com,Lingopie Spanish,"1080p, dual subs",Dual subtitle content
+https://live.ece.utexas.edu/research/LIVE-ASL-VQA/,LIVE ASL VQA Database,Specialized for deaf/hard-of-hearing communication evaluation,American Sign Language video quality assessment
+https://live.ece.utexas.edu/research/LIVEHDR/,LIVE HDR Database,"HDR10 content, various compression levels",First large-scale HDR10 compression database
+http://live.ece.utexas.edu/research/LIVEHTTPStreaming/index.html,LIVE HTTP Streaming,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: DASH, Rate adaptation",Adaptive streaming tests
+http://live.ece.utexas.edu/research/LIVEMobile/index.html,LIVE Mobile Database,"Resolution: 1280x720, Codec: H.264/AVC, FPS: 30, Format: MP4, Wireless distortions",Mobile video quality
+http://live.ece.utexas.edu/research/Quality/live_video.html,LIVE Video DB - Blue Sky,"Resolution: 768x432, Codec: H.264/AVC, FPS: 25, Format: YUV, 217 frames",Reference content for quality testing
+https://live.ece.utexas.edu/research/LIVEVQC/,LIVE VQC Database,"Various resolutions and frame rates, authentic distortions",585 videos with real-world in-capture distortions
+http://live.ece.utexas.edu/research/LIVEWILD/index.html,LIVE Wild Database,"Resolution: Various, Codec: Various, FPS: Various, Format: MP4, Mobile capture",Authentic distortions
+http://live.ece.utexas.edu/research/LIVE_YT_UGC/index.html,LIVE YT-UGC Database,"Resolution: Multiple, Codec: Various, FPS: Various, Format: MP4, User uploads",YouTube content tests
+http://live.ece.utexas.edu/research/LIVE_NFLXStudy/nflx_index.html,LIVE-Netflix Database,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 24-30, Format: MP4, Playout stalls",Streaming quality tests
+https://live.ece.utexas.edu/research/LIVE_YT_HFR/,LIVE-YouTube HFR Database,"Multiple frame rates, YouTube-style content",Variable frame rate video database
+https://livestream-test.liverail.com/sintel/sintel.m3u8,LiveRail Cam,"HLS, H.264, 720 p",Live camera feed
+https://www.robots.ox.ac.uk/~vgg/data/lip_reading/lrs3.html,LRS3-TED Dataset,"Resolution: 224x224, Codec: H.264/AVC, FPS: 25, Format: MP4, 400 hours",Lip reading
+https://www.robots.ox.ac.uk/~vgg/data/lip_reading/lrw1.html,LRW Dataset,"Resolution: 256x256, Codec: H.264/AVC, FPS: 25, Format: MP4, 1K words",Word-level lip reading
+https://sites.google.com/site/describingmovies/,LSMDC Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 24, Format: MP4, 118K clips",Movie description
+Unreal Engine 5,Lyra Game,Scalable quality,Complete game example
+https://personal.ie.cuhk.edu.hk/~ccloy/downloads_mall_dataset.html,Mall Dataset,"Resolution: 640x480, Codec: JPEG sequences, FPS: 1, Format: Images, 2K frames",Crowd counting
+NASA gallery,Mars Rover,1920×1080,Perseverance rover video
+https://matroska-samples/sintel_subs.mkv,Matroska MKV Subs,"MKV, H.264, 1080 p",MKV text + PGS
+http://mcl.usc.edu/mcl-v-database/,MCL-V Database,"Resolution: 1920x1080, Codec: H.264/HEVC, FPS: 24-30, Format: MP4, Various QP",Compression artifact tests
+MediaElement.js repository,ME.js MP4 Test,"H.264, AAC audio",Cross-browser test file
+https://iplab.dmi.unict.it/MECCANO/,MECCANO Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, 20 actions",Multimodal egocentric
+http://www.multimediaeval.org/,MediaEval Datasets,"Resolution: Multiple, Codec: Various, FPS: Various, Format: Multiple",Multimedia evaluation
+https://www.cs.cornell.edu/projects/megadepth/,MegaDepth Dataset,"Resolution: Multiple, Codec: JPEG images, FPS: N/A, Format: Images, 1M images",Internet photos
+http://megaface.cs.washington.edu/,MegaFace Dataset,"Resolution: Multiple, Codec: JPEG images, FPS: N/A, Format: Images, 1M faces",Face recognition
+ARRI samples,Mini LF ARRIRAW,"4.5K, ARRIRAW",Large format RAW
+https://ocw.mit.edu/,MIT CS Lecture,"480p, downloadable",Computer Science lecture
+http://cbcl.mit.edu/software-datasets/PedestrianData.html,MIT Pedestrian,"Resolution: Multiple, Codec: JPEG images, FPS: N/A, Format: Images, 709 images",Street scenes
+MIT OCW,MIT Physics,"720p, MP4",Physics experiment video
+https://gitlab.com/mpeg-i-visual,MIV Test Sequences,Multiple camera views with depth,6DoF immersive video content
+https://assets.mixkit.co/videos/1414/download/,Mixkit Sea 4 K,"MP4, H.264, 4 K",Calm sea 4 K
+https://assets.mixkit.co/videos/1136/download/,Mixkit Sunset 4 K,"MP4, H.264, 4 K",Sunset UHD
+https://sourceforge.net/projects/matroska/files/test_files/,MKV Multi-Audio,5 language tracks,Multiple audio tracks
+https://mlb-demo-pr-live/manifest.mpd,MLB PR Live,"DASH, PR, 720 p",MLB PR live
+http://mmspg.epfl.ch/hdr-eye,MMSPG Database,"Resolution: 1920x1080, Codec: HEVC/H.265, FPS: 24-50, Format: MP4, PQ/HLG",HDR video tests
+https://media.xiph.org/video/derf/yuv/mobile_cif.yuv,Mobile CIF,".yuv, 352×288",Classic CIF clip
+https://data.cstr.ed.ac.uk/modality/,MODALITY Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 50, Format: MP4, 35 speakers",Audio-visual corpus
+http://moments.csail.mit.edu/,Moments in Time,"Resolution: 256x256, Codec: H.264/AVC, FPS: 30, Format: MP4, 3 seconds",Event understanding tests
+https://motchallenge.net/,MOT Challenge,"Resolution: Multiple, Codec: H.264/AVC, FPS: 25-30, Format: MP4",Multi-object tracking
+https://motchallenge.net/data/MOT20/,MOT20 Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 25, Format: MP4, 8 videos",Crowded scene tracking
+https://media.xiph.org/video/derf/yuv/mother_daughter_cif.yuv,Mother‑Daughter CIF,".yuv, 352×288",CIF clip
+Blur Busters,Motion Test,24-240fps,Moving patterns
+http://www.vision.caltech.edu/Video_Datasets/CRIM13/CRIM13.html,Mouse Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: AVI, Behavior",Laboratory mice
+https://www.biomotionlab.ca/movi/,MoVi Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: Various, Format: MP4, 90 subjects",Motion video
+http://moviegraphs.cs.toronto.edu/,MovieGraphs Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 24, Format: MP4, 51 movies",Scene understanding
+http://movieqa.cs.toronto.edu/,MovieQA Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 24, Format: MP4, 408 movies",Story comprehension
+http://visilab.etsii.uclm.es/personas/oscar/FightDetection/index.html,Movies Fight,"Resolution: Multiple, Codec: H.264/AVC, FPS: Various, Format: AVI, 200 videos",Violence in movies
+https://mpeg.chiariglione.org/standards/mpeg-4/conformance-testing,MPEG-4 ASP Conformance,"B-frames, quarter-pixel MC",Advanced Simple Profile test vectors
+https://mpeg-tiles-demo/manifest.mpd,MPEGLab Tiles,"DASH, HEVC tiles, 8 K",Tiled 360° test
+https://mpeg-viewport-demo/manifest.mpd,MPEGLab Viewport,"DASH, HEVC, 360°",Viewport‑adaptive
+http://gvv.mpi-inf.mpg.de/3dhp-dataset/,MPI-INF-3DHP,"Resolution: 2048x2048, Codec: H.264/AVC, FPS: 25, Format: MP4, 1.3M frames",3D human pose
+https://www.mpi-inf.mpg.de/departments/computer-vision-and-machine-learning/research/human-activity-recognition/mpii-cooking-activities-dataset/,MPII Cooking,"Resolution: 1624x1224, Codec: H.264/AVC, FPS: 30, Format: MP4, 273 videos",Cooking activities
+http://human-pose.mpi-inf.mpg.de/,MPII Human Pose,"Resolution: Multiple, Codec: JPEG sequences, FPS: N/A, Format: Images, 25K annotations",Pose estimation tests
+Medical simulators,MRI Training,Interactive 3D,MRI operation tutorial
+https://www.microsoft.com/en-us/research/people/zliu/?from=http%3A%2F%2Fresearch.microsoft.com%2Fen-us%2Fpeople%2Fzliu%2Factionrecorsrc%2F,MSR Gesture 3D,"Resolution: 640x480, Codec: Depth maps, FPS: 30, Format: Binary, 12 gestures",Hand gestures
+https://www.microsoft.com/en-us/research/publication/msr-vtt-a-large-video-description-dataset-for-bridging-video-and-language/,MSR-VTT Dataset,"Resolution: 320x240, Codec: H.264/AVC, FPS: 30, Format: MP4, 10K clips",Video understanding tests
+https://sites.google.com/view/wanqingli/data-sets/msr-action3d,MSRAction3D Dataset,"Resolution: 640x480, Codec: Depth maps, FPS: 15, Format: Binary, 20 actions",3D action dataset
+https://www.microsoft.com/en-us/research/project/msrc-12-kinect-gesture-data-set/,MSRC-12 Dataset,"Resolution: 640x480, Codec: CSV format, FPS: 30, Format: Skeleton, 12 gestures",Kinect gestures
+https://sites.google.com/view/wanqingli/data-sets/msr-dailyactivity3d,MSRDailyActivity3D,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: AVI, RGB-D",3D daily activities
+https://www.cs.utexas.edu/users/ml/clamp/videoDescription/,MSVD Dataset,"Resolution: Multiple, Codec: Various, FPS: 30, Format: AVI, 2K videos",Video description
+QoMEX proceedings,MTF Dataset,Multi-modal content,Multimedia storytelling quality assessment
+https://jet-stream.com/multi-cdn/,Multi-CDN Demo,7+ CDN providers,CDN switching test
+https://github.com/mit-ll/Multi-Moments-in-Time,Multi-Moments,"Resolution: 256x256, Codec: H.264/AVC, FPS: Various, Format: MP4, 313 classes",Multi-label moments
+https://github.com/princeton-vl/multi-moments,Multi-Moments Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 25K videos",Multi-event localization
+Research sets,Multi-view,4-16 views,Multiple angles
+http://ai.stanford.edu/~syyeung/everymoment.html,MultiTHUMOS Dataset,"Resolution: 320x240, Codec: H.264/AVC, FPS: 30, Format: MP4, 65 classes",Dense action labels
+http://gvv.mpi-inf.mpg.de/projects/SingleShotMultiPerson/,MuPoTS-3D,"Resolution: 2048x2048, Codec: PNG images, FPS: N/A, Format: Images, 20 scenes",Multi-person 3D
+https://test-streams.mux.dev/,Mux Test Clip,"720p, auto-delete after 24h",10-second watermarked clip
+https://test-streams.mux.dev/dai-discontinuity-deltatre/manifest.m3u8,Mux Ad‑Insertion,"HLS, H.264, 720 p, SCTE‑35",SSAI demo stream
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8,Mux BBB ABR,"HLS, H.264, 1080 p, ABR",Big Buck Bunny multirendition
+https://test-streams.mux.dev/sintel_subs/main.m3u8,Mux Sintel VTT,"HLS, H.264, 1080 p, WebVTT",Sintel with WebVTT
+https://test-streams.mux.dev/tos_ismc/main.m3u8,Mux ToS + IMSC,"HLS, H.264, 1080 p, captions",ToS with WebVTT/IMSC captions
+LG demos,NanoCell Test,"4K, HDR10",Color accuracy demo
+https://nasatv-vod.akamaized.net/mars8k/manifest.mpd,NASA Mars 8 K,"MP4, H.265, 7680×4320",8 K Mars rover
+https://playertest.longtailvideo.com/adaptive/nasa/index.m3u8,NASA TV Public,"HLS, H.264, 720 p, live",NASA live feed
+https://nasatv-vod.akamaized.net/tv/NASA-UHD/manifest.mpd,NASA UHD,"DASH, HEVC, 4 K",NASA UHD VOD
+https://opencontent.netflix.com/,Netflix Chimera 8K,"Resolution: 7680x4320, Codec: HEVC/H.265, FPS: 60, Format: MP4, Duration: 6:20",Ultra high resolution test content
+https://research.netflix.com/research-area/analytics,Netflix Public Dataset,"Resolution: Multiple, Codec: H.264/HEVC/VP9, FPS: Various, Format: MP4, A/B tests",Streaming quality data
+https://github.com/Netflix/vmaf,Netflix VMAF Test Content,"Resolution: Multiple, Codec: H.264/HEVC/AV1, FPS: Various, Format: MP4, VMAF",Perceptual quality tests
+https://download.blender.org/cosmos/cosmos_8k.mp4,Netflix Cosmos 8 K,"MP4, H.265, 7680×4320",Cosmos Laundromat 8 K
+https://download.tsi.telecom-paristech.fr/gpac/DrivingPOV/manifest.mpd,Netflix DrivingPOV,"DASH, HEVC, 4 K HDR",Netflix HDR test
+https://media.xiph.org/video/Netflix/DrivingPOV_hdr10.mp4,Netflix DrivingPOV HDR10,"MP4, HEVC, 3840×2160, HDR10",HDR10 race POV
+https://media.xiph.org/video/Netflix/ElFuente_hdr10.mp4,Netflix ElFuente HDR,"MP4, HEVC, 3840×2160, HDR10",El Fuente HDR sample
+https://download.tsi.telecom-paristech.fr/gpac/Meridian/meridian.mpd,Netflix Meridian,"DASH, AVC, 4 K",Netflix open 4 K
+https://media.xiph.org/video/Netflix/Meridian_hdr10.mp4,Netflix Meridian HDR,"MP4, HEVC, 3840×2160, HDR10",Meridian HDR sample
+https://download.netflix.com/pr/meridian_4k.mpd,Netflix PR Meridian,"DASH, PR/AVC, 4 K",PR Meridian 4 K
+https://download.tsi.telecom-paristech.fr/gpac/Tango/tango.mpd,Netflix Tango,"DASH, AVC, 1080 p",Netflix tango test
+https://media.xiph.org/video/Netflix/Tango_hdr10.mp4,Netflix Tango HDR,"MP4, HEVC, 3840×2160, HDR10",Tango HDR sample
+https://download.netflix.com/wv/meridian_4k.mpd,Netflix WV Meridian,"DASH, WV/AVC, 4 K",WV Meridian 4 K
+https://media.xiph.org/video/derf/yuv/news_qcif.yuv,News QCIF,".yuv, 176×144",QCIF clip
+https://nfl-demo-wv-live/manifest.mpd,NFL WV Live,"DASH, WV, 720 p",NFL WV live
+http://ci2cv.net/nfs/,NfS Dataset,"Resolution: 960x480, Codec: H.264/AVC, FPS: 240, Format: MP4, 100 videos",Need for Speed bench
+Local nginx-rtmp setup,nginx-rtmp HLS,Configurable segments,RTMP to HLS conversion
+https://ops.fhwa.dot.gov/trafficanalysistools/ngsim.htm,NGSIM Dataset,"Resolution: Trajectory data, Codec: CSV, FPS: 10, Format: Tracks, 45 min",Highway trajectories
+NHK technical demos,NHK 8K Olympics,"7680×4320, 60fps, 22.2ch audio",8K Super Hi-Vision Olympic footage
+NHK technical resources,NHK HLG Nature,"3840×2160, HLG, 50fps",Hybrid Log-Gamma HDR nature content
+https://nhk8k-hdr.s3.amazonaws.com/nhk8k_hdr10.mp4,NHK 8 K HDR10,"MP4, HEVC, 7680×4320, HDR10",8 K HDR10 sample
+https://nhk8k-hlg.s3.amazonaws.com/nhk8k_hlg.mp4,NHK 8 K HLG,"MP4, HEVC, 7680×4320, HLG",8 K HLG sample
+https://nhk8k.s3.amazonaws.com/parade8k.mp4,NHK 8 K Parade,"MP4, H.265, 7680×4320",8 K parade
+https://nhk8k.s3.amazonaws.com/space8k.mp4,NHK 8 K Space,"MP4, H.265, 7680×4320",8 K ISS footage
+https://nhk-caption-test.s3.amazonaws.com/arib.m3u8,NHK ARIB,"HLS, H.264, 720 p, ARIB",ARIB captions sample
+https://nhk-demo-fp.s3.amazonaws.com/playlist.m3u8,NHK HLG FP,"HLS, FP/HEVC, HLG",NHK FP HDR
+https://nhk-demo-wv.s3.amazonaws.com/manifest.mpd,NHK HLG WV,"DASH, WV/HEVC, HLG",NHK WV HDR
+https://nhl-demo.akamaized.net/4k/manifest.mpd,NHL Replay 4 K,"DASH, HEVC, 4 K",4 K hockey highlight
+https://www.nicta.com.au/category/research/computer-vision/,NICTA Pedestrian,"Resolution: Multiple, Codec: JPEG images, FPS: N/A, Format: Images, 25K frames",Surveillance footage
+NOAA archives,NOAA Hurricane,Animated GIF/MP4,Weather satellite imagery
+rtmp://localhost:1935/live/stream,Node Media RTMP,RTMP/HTTP-FLV/HLS,Node.js RTMP server
+https://vr-demo.ndl.ebsd.apple.com/ozo_360/index.m3u8,Nokia OZO 360,"HLS, H.264, 4 K VR",360° VR stream
+https://ozo-vr.s3.amazonaws.com/concert_360.mp4,Nokia OZO Concert,"MP4, H.265, 3840×3840",OZO concert 3D
+https://ozo-vr.s3.amazonaws.com/lab_360.mp4,Nokia OZO Lab,"MP4, H.265, 3840×3840",OZO lab 3D
+NPAW demo streams,NPAW Test Stream,Real-time metrics,Video analytics test
+http://rose1.ntu.edu.sg/Datasets/cctvFights.asp,NTU CCTV-Fights Dataset,"5 seconds to 12 minutes duration, average 2 minutes","1,000 CCTV videos of real-world fights"
+http://rose1.ntu.edu.sg/Datasets/actionRecognition.asp,NTU RGB+D Dataset,"1920×1080 RGB, 512×424 depth/IR, 3D skeleton data","56,880 action samples with multi-modal data"
+https://rose1.ntu.edu.sg/dataset/actionRecognition/,NTU RGB+D Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: AVI, Kinect v2",3D action dataset
+http://rose1.ntu.edu.sg/Datasets/videoObjectInstance.asp,NTU-VOI Dataset,Bounding box annotations per frame,146 video clips with object instance annotations
+https://github.com/Yu-Wu/NUS-PRO,NUS-PRO Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, 365 videos",Person re-id tracking
+https://www.nuscenes.org/,nuScenes Dataset,"Resolution: 1600x900, Codec: JPEG sequences, FPS: 12, Format: Images, 360°",Autonomous driving
+https://nvidia-8k-demo.s3.amazonaws.com/ripples8k.mp4,NVidia 8 K Ripples,"MP4, H.265, 7680×4320",8 K water ripples
+https://gjy3035.github.io/NWPU-Crowd-Sample-Code/,NWPU-Crowd Dataset,"Resolution: Multiple, Codec: JPEG images, FPS: N/A, Format: Images, 5K images",Large-scale crowd
+https://grail.cs.washington.edu/projects/AudioToObama/,ObamaSet,"Resolution: 256x256, Codec: H.264/AVC, FPS: 25, Format: MP4, 14 hours",Lip sync dataset
+https://www.di.ens.fr/willow/research/obman/,ObMan Dataset,"Resolution: 256x256, Codec: H.264/AVC, FPS: 30, Format: MP4, Synthetic",Hand-object manip
+https://oculus-vr.s3.amazonaws.com/trailer5k.mp4,Oculus Trailer 5 K,"MP4, H.264, 5120×2560",Oculus Quest trailer
+http://okutama-action.org/,Okutama-Action,"Resolution: 3840x2160, Codec: H.264/AVC, FPS: 30, Format: MP4, 43min",Aerial view actions
+http://vision.stanford.edu/Datasets/OlympicSports/,Olympic Sports,"Resolution: Multiple, Codec: H.264/AVC, FPS: 25, Format: MP4, 16 sports",Sports action tests
+https://github.com/open-mmlab/mmaction2/blob/master/configs/recognition/omnisource/README.md,OmniSource Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, Kinetics+",Web video dataset
+http://www.nlpr.ia.ac.cn/iva/yfzhang/datasets/orgbd.html,Online RGBD Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: AVI, 7 actions",Online action
+https://storage.googleapis.com/openimages/web/index.html,Open Images Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 9M videos",Video annotations
+OpenCV samples,OpenCV Face Test,Real-time processing,Face detection sample
+https://opensubtitles.org/sample/movie.mp4,OpenSubtitles Embedded,"MP4, H.264, 1080 p, MP4‑text",Movie with embedded subs
+http://vcipl-okstate.org/pbvs/bench/,OSU Dataset,"Resolution: 360x240, Codec: H.264/AVC, FPS: 30, Format: AVI, 10 videos",Thermal pedestrian
+http://cvlab.hanyang.ac.kr/tracker_benchmark/datasets.html,OTB Dataset,"Resolution: Multiple, Codec: Various, FPS: 30, Format: AVI/MP4",Object tracking benchmark
+https://robotcar-dataset.robots.ox.ac.uk/,Oxford RobotCar,"Resolution: 1024x1024, Codec: PNG sequences, FPS: 16, Format: Images, 100+ traversals",All-weather driving
+https://www.csr.unibo.it/research/topics/people-detection-and-tracking/pdestre-dataset,P-DESTRE Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, RGB-D-T",Pedestrian detection
+https://pro-av.panasonic.net/en/products/au-eva1/sample.html,Panasonic EVA1 5.7K,"Resolution: 5720x3016, Codec: ProRes 422 HQ, FPS: 29.97, Format: MOV",Cinema camera test content
+https://panasonic-hdr.com/hdr1000.mp4,Panasonic HDR1000,"MP4, HEVC, 3840×2160, HDR10",HDR reference clip
+https://panasonic-hlg.s3.amazonaws.com/truck_hlg.mp4,Panasonic HLG Truck,"MP4, HEVC, 4 K, HLG",HLG truck sample
+https://panasonicvaricam.s3.amazonaws.com/vraw_sample.mxf,Panasonic Varicam V‑RAW,"4096×2160, 12‑bit",".mxf, V‑RAW, 4 K"
+https://panasonic-hdr.com/venice_hdr.mp4,Panasonic Venice HDR,"MP4, HEVC, 3840×2160, HDR10",HDR city clip
+http://domedb.perception.cs.cmu.edu/handdb.html,Panoptic Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 15K frames",Hand keypoints
+https://media.xiph.org/video/derf/yuv/paris_cif.yuv,Paris CIF,".yuv, 352×288",Classic CIF clip
+https://www.trace.ethz.ch/pathtrack/,PathTrack Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 720 videos",Video object tracking
+PBS technical partnerships,PBS 4K HDR Live,"4Kp60, HLG10, DTS:X 7.1.4",Live production workflow test
+https://peacock-demo.nbcuni.com/big/manifest.mpd,Peacock Big,"DASH, AVC, 1080 p",Long NBC clip
+https://peacock-demo-pr.s3.amazonaws.com/manifest.mpd,Peacock PR,"DASH, PR, AVC",Peacock PR VOD
+https://peacock-demo.nbcuni.com/tiny/manifest.mpd,Peacock Tiny,"DASH, AVC, 720 p",Short NBC clip
+https://pedx.io/,PedX Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, 5K videos",Pedestrian crossing
+http://dreamdragon.github.io/PennAction/,Penn Action Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: MP4, 2.3K videos",Human actions
+https://www.cis.upenn.edu/~jshi/ped_html/,PennFudan Dataset,"Resolution: Multiple, Codec: PNG images, FPS: N/A, Format: Images, 170 images",Pedestrian detection
+http://www.cvg.reading.ac.uk/PETS2009/a.html,PETS Dataset,"Resolution: 768x576, Codec: JPEG sequences, FPS: 7, Format: Images",Tracking evaluation
+"FTP access via tremplin.epfl.ch (credentials: [email protected], password: ohsh9jah4T)",PEViD-UHD Surveillance Dataset,"3840×2160, 30fps, 13 seconds each, Samsung Galaxy Note 3 capture",26 4K UHD surveillance video sequences for privacy evaluation
+https://player.vimeo.com/external/308597036.hd.mp4?s=be0738_pexels.mp4,Pexels Berlin 4 K,"MP4, H.264, 4 K",Berlin street 4 K
+https://player.vimeo.com/external/354244458.hd.mp4?s=mountain_pexels.mp4,Pexels Mountains 4 K,"MP4, H.264, 4 K",Mountain 4 K
+http://data.nvision2.eecs.yorku.ca/PIE_dataset/,PIE Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, 6 hours",Pedestrian intention
+https://cdn.pixabay.com/video/2020/04/27/35546-4k.mp4,Pixabay Forest 4 K,"MP4, H.264, 4 K",Forest UHD
+https://cdn.pixabay.com/video/2020/05/16/39185-4k.mp4,Pixabay Waterfall 4 K,"MP4, H.264, 4 K",Waterfall UHD
+https://google-sample-videos.s3.amazonaws.com/pixel8_hdr.mp4,Pixel 8 HDR,".mp4, H.265, 4 K HDR",Pixel HDR video
+https://www.icst.pku.edu.cn/struct/Projects/PKUMMD.html,PKU-MMD Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: AVI, RGB-D-skeleton",Multi-modality actions
+https://plyr.io/,Plyr Blue Moon,HD with captions,View From A Blue Moon
+https://github.com/cvlab-stonybrook/POI,POI Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, Surveillance",Person of interest
+https://posetrack.net/,PoseTrack Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 550 videos",Multi-person pose
+https://prevention-dataset.inria.fr/,PREVENTION Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, 1.2K videos",Pedestrian intention
+https://prox.is.tue.mpg.de/,PROX Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, RGB-D",3D proxemics
+https://test-streams.mux.dev/pts_shift/master.m3u8,PTS‑Shift,"HLS, H.264, 720 p",Discontinuity test
+demolandia.net,QLED Demo,"4K, DCI-P3",Color showcase
+Meta Quest Store,Quest 3 MR,Passthrough AR,Mixed reality test
+https://github.com/facebookresearch/VMZ,R(2+1)D Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, Kinetics",Factorized convolution
+http://pro.hw.ac.uk/radiate/,RADIATE Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 10, Format: MP4, Radar+camera",Radar in weather
+RAI technical center,RAI 4K Test,"3840×2160, 50fps",Italian 4K test transmission
+https://www.wilddash.cc/railsem19,RailSem19 Dataset,"Resolution: 8000x4000, Codec: JPEG images, FPS: N/A, Format: Images, 8.5K frames",Railway scenes
+https://rakuten-test.azureedge.net/trailer/manifest.mpd,Rakuten Promo,"DASH, AVC, 1080 p",Rakuten trailer
+https://zenodo.org/record/1188976,RAVDESS Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, 24 actors",Emotional speech
+https://www.red.com/sample-r3d-files,RED Sample R3D - A001_C014_01217W,"Resolution: 8192x4320, Codec: REDCODE RAW, FPS: 24, Format: R3D, 8K Full Frame",Professional camera test footage
+https://redbull-dash-live.rampage/manifest.mpd,RedBull Rampage,"DASH, AVC, 1080 p, live",Red Bull MTB event
+https://seungjunnah.github.io/Datasets/reds.html,REDS Dataset,"Resolution: 720p/240p pairs, Codec: H.264/AVC, FPS: 30, Format: MP4, 100 clips",Video super-resolution
+https://red.com/sample/dragon_6k.r3d,RED Dragon 6 K,".r3d, REDRAW, 6144×3160",RED R3D 6 K
+https://red.com/sample/helium_8k.r3d,RED Helium 8 K,".r3d, 8192×4320",RED Helium 8 K
+https://red-hdr.s3.amazonaws.com/red_hdr_sample.r3d,RED R3D HDR,".r3d, REDRAW, 6 K",RED R3D HDR sample
+Pro archives,Reference Set,Uncompressed,Pristine source
+http://adsc.illinois.edu/sites/default/files/files/ADSC-RGBD-dataset-download-instructions.pdf,RGBD-HuDaAct Dataset,"Resolution: 640x480, Codec: ONI format, FPS: 30, Format: ONI, RGB-D",Human daily activity
+https://sites.google.com/view/ahutracking001/,RGBT234 Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 234 videos",RGB-thermal tracking
+https://lmb.informatik.uni-freiburg.de/resources/datasets/RenderedHandposeDataset.en.html,RHD Dataset,"Resolution: 320x320, Codec: PNG images, FPS: N/A, Format: Images, 44K frames",Rendered hands
+https://www.rmit.edu.au/research/centres-collaborations/centre-for-integrated-circuits-and-systems,RMIT Database,"Resolution: 768x432, Codec: H.264/AVC, FPS: 25, Format: MP4, 10 seconds",Sport video tests
+https://github.com/gurkirt/road-dataset,ROAD Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 12, Format: MP4, 22 videos",Road event awareness
+https://roku-static.s3.amazonaws.com/cea608_demo.m3u8,Roku 608 Demo,"HLS, H.264, 720 p",Roku CEA‑608
+https://roku-example.s3.amazonaws.com/cats/cats.m3u8,Roku Cats,"HLS, H.264, 720 p",Roku dev demo cats
+https://roku-example.s3.amazonaws.com/dogs/dogs.m3u8,Roku Dogs,"HLS, H.264, 720 p",Roku dev demo dogs
+https://roku-static.s3.amazonaws.com/vtt_demo.m3u8,Roku VTT Demo,"HLS, H.264, 720 p, VTT",Roku VTT captions
+https://www.round-dataset.com/,RounD Dataset,"Resolution: Trajectory data, Codec: CSV, FPS: 25, Format: Tracks, 6 hours",Roundabout drone
+https://www.nvidia.com/geforce/community/demos/,RTX HDR Test,SDR to HDR,AI HDR conversion
+https://github.com/mchengny/RWF2000-Video-Database-for-Violence-Detection,RWF-2000 Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: AVI, 2K videos",Violence detection
+http://vm2.dashif.org/livesim-dev/segtimeline_1/testpic_6s/Manifest.mpd,Rx-player DASH,Multi-bitrate DASH,DASH streaming test
+https://samplelib.com/lib/preview/mp4/sample-10s.mp4,Samplelib 10 s,"MP4, H.264, 1280×720",10‑second clip
+https://samplelib.com/lib/preview/mp4/sample-15s.mp4,Samplelib 15 s,"MP4, H.264, 1280×720",15‑second clip
+https://samplelib.com/lib/preview/mp4/sample-20s.mp4,Samplelib 20 s,"MP4, H.264, 1280×720",20‑second clip
+https://samplelib.com/lib/preview/mp4/sample-5s.mp4,Samplelib 5 s,"MP4, H.264, 1280×720",5‑second clip
+https://test-streams.mux.dev/hls-aes/media.m3u8,Sample‑AES Demo,"HLS, H.264, 720 p, AES",Encrypted SAMPLE‑AES
+https://sample-videos.com/video123/mp4/360/big_buck_bunny_360p_10mb.mp4,Sample‑Videos 10MB,"MP4, H.264, 640×360",10 MB MP4 test
+https://sample-videos.com/video123/mp4/360/big_buck_bunny_360p_2mb.mp4,Sample‑Videos 2MB,"MP4, H.264, 640×360",2 MB MP4 test
+https://sample-videos.com/video123/mp4/360/big_buck_bunny_360p_5mb.mp4,Sample‑Videos 5MB,"MP4, H.264, 640×360",5 MB MP4 test
+https://sample-videos.com/video123/mp4/4k/30mb_aerial4k.mp4,Sample‑Videos Aerial4K,"MP4, H.264, 4 K",Aerial 4 K 30 MB
+https://sample-videos.com/video123/mp4/4k/15mb_bigcity4k.mp4,Sample‑Videos BigCity4K,"MP4, H.264, 4 K",Big city 4 K 15 MB
+https://sample-videos.com/video123/mp4/4k/2mb_dolphin4k.mp4,Sample‑Videos Dolphin4K,"MP4, H.264, 4 K",Dolphin 4 K 2 MB
+https://sample-videos.com/video123/mp4/4k/10mb_dolphin4k.mp4,Sample‑Videos Dolphin4K‑10MB,"MP4, H.264, 4 K",Dolphin 4 K 10 MB
+https://sample-videos.com/video123/mp4/4k/5mb_dolphin4k.mp4,Sample‑Videos Dolphin4K‑5MB,"MP4, H.264, 4 K",Dolphin 4 K 5 MB
+https://sample-videos.com/video123/mp4/4k/20mb_nature4k.mp4,Sample‑Videos Nature4K,"MP4, H.264, 4 K",Nature 4 K 20 MB
+https://sample-videos.com/video123/mp4/4k/40mb_night4k.mp4,Sample‑Videos Night4K,"MP4, H.264, 4 K",Night lapse 4 K 40 MB
+https://sample-videos.com/video123/mp4/360/big_buck_bunny_360p_1mb.mp4,Sample‑Videos Small 1MB,"MP4, H.264, 640×360",1 MB MP4 test
+https://samsung8k.s3.amazonaws.com/explorer8k.mp4,Samsung 8 K Explorer,"MP4, H.265, 7680×4320",8 K nature demo
+https://samsung8k.s3.amazonaws.com/iceland8k.mp4,Samsung 8 K Iceland,"MP4, H.265, 7680×4320",8 K Iceland drone
+https://samsung4k.s3.amazonaws.com/bird_4k.mp4,Samsung Bird 4 K,"MP4, H.264, 4 K",Bird UHD sample
+https://samsung4k.s3.amazonaws.com/city_4k.mp4,Samsung City 4 K,"MP4, H.264, 4 K",City UHD sample
+https://samsunghdr.s3.amazonaws.com/oceanic_hdr10.mp4,Samsung Oceanic HDR,"MP4, HEVC, 3840×2160, HDR10",Ocean HDR sample
+https://samsung4k.s3.amazonaws.com/surf_4k.mp4,Samsung Surf 4 K,"MP4, H.264, 4 K",Surf UHD sample
+https://samsung4k.s3.amazonaws.com/travel_4k.mp4,Samsung Travel 4 K,"MP4, H.264, 4 K",Travel UHD sample
+https://samsunghdr.s3.amazonaws.com/wonderland_hdr10.mp4,Samsung Wonderland HDR,"MP4, HEVC, 3840×2160, HDR10",Wonderland HDR sample
+https://www3.cs.stonybrook.edu/~kyun/research/kinect_interaction/index.html,SBU Kinect,"Resolution: 640x480, Codec: H.264/AVC, FPS: 15, Format: AVI, RGB-D",Two-person interaction
+https://www.scte.org/standards/,SCTE Test Content,"Resolution: HD/UHD, Codec: H.264/HEVC, FPS: 60, Format: TS, SCTE-35 markers",Cable TV test materials
+https://web.engr.oregonstate.edu/~lif/SegTrack2/dataset.html,SegTrackV2 Dataset,"Resolution: Multiple, Codec: Various, FPS: 25-30, Format: AVI, 14 videos",Video segmentation
+https://shaka-player-demo.appspot.com/demo/,Shaka Player Demo Content,"Resolution: Multiple, Codec: H.264/VP9/AV1, FPS: Various, Format: DASH, Multi-DRM",Google player test streams
+https://storage.googleapis.com/shaka-demo-assets/bbb-dark-truths-hls/master.m3u8,Shaka BBB,"HLS, H.264, 1080 p",BBB clear stream
+https://storage.googleapis.com/shaka-demo-assets/sintel-multisub/manifest.mpd,Shaka MultiLang,"DASH, AVC, 1080 p, VTT",Shaka multi‑subtitle
+https://storage.googleapis.com/shaka-demo-assets/angel-one-playready/dash.mpd,Shaka PR,"DASH, CENC/PR, AVC",Shaka PlayReady
+https://storage.googleapis.com/shaka-demo-assets/tos-hls/master.m3u8,Shaka ToS,"HLS, H.264, 1080 p",ToS clear stream
+https://storage.googleapis.com/shaka-demo-assets/angel-one-widevine/dash.mpd,Shaka Widevine,"DASH, CENC/WV, AVC",Shaka WV content
+https://www.cs.sfu.ca/~mori/research/datasets/,ShakeFive2,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: AVI, RGB-D",Human greetings
+https://github.com/desenzhou/ShanghaiTechDataset,ShanghaiTech Crowd,"Resolution: Multiple, Codec: JPEG images, FPS: N/A, Format: Images, 1.2K images",Crowd counting
+https://svip-lab.github.io/dataset/campus_dataset.html,ShanghaiTech Dataset,"Resolution: 856x480, Codec: H.264/AVC, FPS: 24, Format: AVI, 437 videos",Anomaly detection
+https://media.xiph.org/video/derf/yuv/silent_cif.yuv,Silent CIF,".yuv, 352×288",CIF clip
+http://peach.themazzone.com/durian/movies/sintel-4k.mp4,Sintel 4K,"Resolution: 4096x1744, Codec: H.264/AVC, FPS: 24, Format: MP4, Duration: 14:48, DCI 4K",Blender Foundation open movie
+http://medialab.sjtu.edu.cn/web4k/index.html,SJTU 4K Dataset - BundNightscape,"Resolution: 3840x2160, Codec: HEVC/H.265, FPS: 30, Format: MP4, 150 frames",Night scene 4K content
+https://ivc.sjtu.edu.cn/8k360/city_8k.yuv,SJTU 360 City,".yuv, 8192×4096",360° city 8 K
+https://ivc.sjtu.edu.cn/8k360/forest_8k.yuv,SJTU 360 Forest,".yuv, 8192×4096",360° forest 8 K
+https://ivc.sjtu.edu.cn/4k/BlueSky_3840x2160_60fps_10bit.yuv,SJTU BlueSky,".yuv, 10‑bit, 4 K",SJTU 4 K BlueSky
+https://ivc.sjtu.edu.cn/4k/GIFShow_3840x2160_60fps_10bit.yuv,SJTU GIFShow,".yuv, 10‑bit, 4 K",SJTU 4 K GIFShow
+https://ivc.sjtu.edu.cn/4k/ParkJoy_3840x2160_60fps_10bit.yuv,SJTU ParkJoy,".yuv, 10‑bit, 4 K",SJTU 4 K ParkJoy
+https://ivc.sjtu.edu.cn/4k/RushHour_3840x2160_60fps_10bit.yuv,SJTU RushHour,".yuv, 10‑bit, 4 K",SJTU 4 K RushHour
+https://ivc.sjtu.edu.cn/4k/Traffic_3840x2160_60fps_10bit.yuv,SJTU Traffic,".yuv, 10‑bit, 4 K",SJTU 4 K Traffic
+https://sample.vodobox.net/skate_phantom_flex_4k/skate_phantom_flex_4k.m3u8,Skate Phantom Flex 4K,"HLS, H.264, 4 K 24 fps, 4 s segments",High‑speed 4 K action clip
+https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3u8,Sky News AU,"HLS, H.264, 540 p, live",Sky News Australia feed
+https://github.com/xhl-video/SmallBigNet,SmallBigNet Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, Kinetics",Multi-resolution nets
+Various sources,SMPTE Bars,HD/UHD versions,Broadcast standard
+https://www.smpte.org/standards/content-technology,SMPTE Test Materials,"Resolution: HD/UHD, Codec: Various, FPS: Standard rates, Format: MXF, SMPTE 2110",Broadcast standards tests
+https://20bn.com/datasets/something-something,Something-Something,"Resolution: Multiple, Codec: H.264/AVC, FPS: 12-30, Format: WebM, 174 classes",Temporal reasoning tests
+https://pro.sony/en_GB/products/digital-cinema-cameras/venice-2,Sony Venice 2 8K,"Resolution: 8640x5760, Codec: X-OCN ST, FPS: 24, Format: MXF, 8.6K, 16-bit",Cinema camera test footage
+https://sony4k.s3.amazonaws.com/camp_4k.mp4,Sony Camp 4 K,"MP4, H.264, 4 K",Camp UHD sample
+https://uhdcontent.sonypicture.com/UltraHD/Cinemartin_HDR10.mp4,Sony Cinemartin HDR,"MP4, HEVC, 3840×2160, HDR10",HDR cityscape
+https://sony4k.s3.amazonaws.com/costarica_4k.mp4,Sony Costa 4 K,"MP4, H.264, 4 K",Costa Rica UHD
+https://uhdcontent.sonypicture.com/UltraHD/Swordsmith_HDR10.mp4,Sony Swordsmith HDR,"MP4, HEVC, 3840×2160, HDR10",HDR swordsmith clip
+https://sony4k.s3.amazonaws.com/swordsmith_4k.mp4,Sony Sword 4 K,"MP4, H.264, 4 K",Swordsmith UHD
+https://sonyraw-downloads.s3.amazonaws.com/venice_xocn.mxf,Sony VENICE X‑OCN,".mxf, X‑OCN, 6 K",VENICE RAW
+https://sony-hdr.s3.amazonaws.com/sony6k_xocn_hdr.mxf,Sony XOCN HDR,".mxf, X‑OCN, 6 K",Sony RAW X‑OCN
+https://github.com/abewley/sort,SORT Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, MOT15",Simple online tracking
+https://sport1.llhls.example.com/master.m3u8,Sport1 LL‑HLS,"HLS, LL‑HLS, 1080 p, live",LL‑HLS 6 s latency
+https://cs.stanford.edu/people/karpathy/deepvideo/,Sports-1M Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 25-30, Format: MP4, 1M videos",Sports video tests
+https://github.com/MCG-NJU/SportsMOT,SportsMOT Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 25, Format: MP4, 240 videos",Sports tracking
+https://spotify-demo-wv.s3.amazonaws.com/manifest.mpd,Spotify Video WV,"DASH, WV, AVC",Spotify WV music video
+SRS Docker demos,SRS WebRTC,Ultra-low latency,WebRTC streaming test
+Stanford research repositories,Stanford Drone Dataset,"Drone-captured overhead videos, crowd dynamics",Aerial view videos for trajectory prediction
+http://cvgl.stanford.edu/projects/uav_data/,Stanford Drone Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 60 videos",Pedestrian tracking
+https://exhibits.stanford.edu/data/catalog/zx935qw7203,Stanford I2V Dataset,"200+ ground-truth queries, visual exploration tools","News video dataset with 3,800+ hours of newscast videos"
+https://sites.google.com/site/zhjw1988/,STB Dataset,"Resolution: 640x480, Codec: PNG sequences, FPS: N/A, Format: Images, 18K frames",Stereo hand pose
+https://github.com/shine636363/STC-Dataset,STC Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: MP4, RGB-D",Depth tracking bench
+https://github.com/JunweiLiang/Multiverse,STCrowd Dataset,"Resolution: Trajectory data, Codec: CSV, FPS: 2.5, Format: Coordinates",Crowd trajectory
+Steam VR,SteamVR Home,Various HMD support,VR environment test
+https://steamvr-demo.s3.amazonaws.com/room360.mp4,SteamVR Room,"MP4, H.264, 4096×2048",SteamVR room clip
+https://media.xiph.org/video/derf/yuv/stefan_cif.yuv,Stefan CIF,".yuv, 352×288",CIF sports clip
+https://vision.eecs.yorku.ca/research/anomalous-behaviour-data/,Subway Dataset,"Resolution: 512x384, Codec: H.264/AVC, FPS: 25, Format: AVI, 2 scenes",Surveillance anomaly
+https://gyglim.github.io/me/vsum/index.html,SumMe Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 25-30, Format: MP4, 25 videos",Video summarization
+https://www.di.ens.fr/willow/research/surreal/,SURREAL Dataset,"Resolution: 320x240, Codec: H.264/AVC, FPS: 30, Format: MP4, 6M frames",Synthetic humans
+https://7dlabs.com/synscapes-overview,SynScapes Dataset,"Resolution: 1440x720, Codec: PNG sequences, FPS: N/A, Format: Images, 25K frames",Synthetic urban
+http://synthia-dataset.net/,SYNTHIA Dataset,"Resolution: 1280x760, Codec: PNG sequences, FPS: 5, Format: Images, 200K frames",Synthetic driving
+http://www.sysu-hcp.net/resources/sysu-3d-hoi,SYSU 3D HOI,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: AVI, RGB-D",3D human-object
+http://cmp.felk.cvut.cz/t-less/,T-LESS Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: AVI, RGB-D",Texture-less objects
+https://github.com/liu-zhy/temporal-adaptive-module,TANet Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, Kinetics",Temporal aggregation
+http://taodataset.org/,TAO Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 2.9K videos",Tracking any object
+http://www.dabi.temple.edu/~hbling/data/TColor-128/TColor-128.html,TC-128 Dataset,"Resolution: Multiple, Codec: Various, FPS: 30, Format: Various, 128 videos",Color tracking bench
+https://sigmedia.tcd.ie/TCDTIMIT/,TCD-TIMIT Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, 62 speakers",Audio-visual speech
+https://github.com/MCG-NJU/TDN,TDN Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, Kinetics",Temporal difference
+https://github.com/Phoenix1327/tea-action-recognition,TEA Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, Kinetics",Temporal excitation
+http://media.xiph.org/mango/tears_of_steel_1080p.webm,Tears of Steel 4K,"Resolution: 3840x1714, Codec: H.264/AVC, FPS: 24, Format: MOV, Duration: 12:14, ProRes",Sci-fi short film test content
+https://dash.tencent.com/hevc/manifest.mpd,Tencent HEVC,"DASH, HEVC, 720 p",Tencent HEVC demo
+https://dash.tencent.com/lowlat/manifest.mpd,Tencent LL‑DASH,"DASH, LL‑DASH, AVC",Low‑latency Tencent
+TFTCentral,TFT HDR Pack,"HDR10, low APL",Monitor testing
+https://github.com/YunseokJANG/tgif-qa,TGIF-QA Dataset,"Resolution: Multiple, Codec: GIF, FPS: 10, Format: GIF, 165K QA pairs",GIF question answering
+https://www.theoplayer.com/theoplayer-demo-drm-hls-dash-stream-test,THEOplayer Test Streams,"Resolution: Multiple, Codec: H.264/HEVC, FPS: Various, Format: HLS/DASH, DRM",Player SDK test content
+https://thetestdata.com/3k-sample.mp4,TheTestData 3 K,"MP4, H.264, 3072×1728",3 K sample
+https://thetestdata.com/5k-sample.mp4,TheTestData 5 K,"MP4, H.264, 5120×2880",5 K sample
+https://thetestdata.com/8k-sample.mp4,TheTestData 8 K,"MP4, H.264, 7680×4320",8 K MV test
+http://ivg.au.tsinghua.edu.cn/dataset/THU_READ.php,THU-READ Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, RGB-D",Egocentric actions
+http://crcv.ucf.edu/THUMOS14/,THUMOS Dataset,"Resolution: 320x240, Codec: H.264/AVC, FPS: 30, Format: MP4, 101 actions",Temporal action tests
+https://tidal-demo-fp.s3.amazonaws.com/playlist.m3u8,Tidal FP,"HLS, FP, HEVC",Tidal FP stream
+https://unity.com/demos/time-ghost,Time Ghost Demo,"4K, HDRP, DOTS ECS",Unity 6 showcase
+https://github.com/facebookresearch/TimeSformer,TimeSformer Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, Kinetics",Temporal transformer
+https://usa.honda-ri.com/titan,TITAN Dataset,"Resolution: 1520x568, Codec: H.264/AVC, FPS: 10, Format: MP4, 700 videos",Traffic interaction
+https://github.com/tjubiit/TJU-Pedestrian-Dataset,TJU-Pedestrian,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 25, Format: MP4, 30 videos",Campus pedestrians
+HDR collections,Tone Map Test,Peak brightness,HDR processing
+https://cvssp.org/data/totalcapture/,TotalCapture,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 60, Format: MP4, IMU+video",Outdoor motion
+https://hengfan2010.github.io/projects/TOTB/,TOTB Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, 225 videos",Transparent object
+https://megapixels.cc/datasets/oxford_town_centre/,Town Centre Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 25, Format: AVI, 4.5K frames",Street monitoring
+https://project.inria.fr/toyotasmarthome/,Toyota Smarthome,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, RGB-D",Daily activities
+https://tracking-net.org/,TrackingNet Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 30K videos",Large-scale tracking
+https://www-nlpir.nist.gov/projects/trecvid/,TRECVID Datasets,"Resolution: Multiple, Codec: MPEG-1/2/4, FPS: 29.97, Format: MPG/MP4",Video retrieval tests
+https://github.com/mit-han-lab/temporal-shift-module,TSM Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, Kinetics",Temporal shift module
+https://github.com/yjxiong/temporal-segment-networks,TSN Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, UCF-101",Temporal segment nets
+https://tubi-test.akamaized.net/movie/manifest.mpd,Tubi Movie Sample,"DASH, AVC, 720 p",Ad‑supported movie
+https://www.mpi-inf.mpg.de/departments/computer-vision-and-machine-learning/research/people-detection-pose-estimation-and-tracking/multi-cue-onboard-pedestrian-detection/,TUD Pedestrian,"Resolution: 720x576, Codec: JPEG images, FPS: N/A, Format: Images, 1K frames",Campus/crossing
+ftp://ftp.ldv.ei.tum.de/pub/test_sequences/,TUM 1080p50 Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 50, Format: YUV, 10-bit",High frame rate tests
+https://multimedia.tencent.com/resources/tvd,TVD Neural Network Training,"3840×2160, 65 frames per sequence",86 video sequences for neural network training
+https://www.robots.ox.ac.uk/~alonso/tv_human_interactions.html,TVHI Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 25, Format: AVI, 4 interactions",TV human interaction
+https://tvqa.cs.unc.edu/,TVQA Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 24, Format: MP4, 22K clips",TV show understanding
+https://github.com/yalesong/tvsum,TVSum Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 50 videos",Video summarization
+Twitch Inspector,Twitch 1080p60,"1080p, 60fps, 6000kbps",High bitrate test
+https://github.com/SUTDCV/UAV-Human,UAV-Human Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, 67K videos",Aerial human actions
+https://cemse.kaust.edu.sa/ivul/uav123,UAV123 Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, UAV footage",Aerial tracking tests
+https://sites.google.com/view/uavdt,UAVDT Dataset,"Resolution: 1080x540, Codec: H.264/AVC, FPS: 30, Format: MP4, 100 videos",UAV detection tracking
+https://www.crcv.ucf.edu/data/UCF101.php,UCF-101 Dataset,"Resolution: 320x240, Codec: Various, FPS: 25, Format: AVI, 101 actions",Action recognition tests
+https://webpages.uncc.edu/cchen62/dataset.html,UCF-Crime Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 1.9K videos",Anomaly detection
+https://www.crcv.ucf.edu/data/ucf-qnrf/,UCF-QNRF Dataset,"Resolution: Multiple, Codec: JPEG images, FPS: N/A, Format: Images, 1.5K images",Crowd counting
+http://www.svcl.ucsd.edu/projects/anomaly/dataset.htm,UCSD Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 10, Format: AVI, Ped1/Ped2",Anomaly detection
+http://www.svcl.ucsd.edu/projects/peoplecnt/,UCSD Dataset,"Resolution: 238x158, Codec: H.264/AVC, FPS: 10, Format: AVI, 2K frames",Crowd analysis
+http://www.cs.cmu.edu/~kkitani/datasets/,UEC Dataset,"Resolution: 1280x720, Codec: H.264/AVC, FPS: 30, Format: MP4, 2 subjects",Egocentric dataset
+https://www.testufo.com/,UFO 240Hz Test,240fps target,Motion clarity test
+Combined sources,Ultimate Suite,Every standard,All-in-one testing
+Android samples,Ultra HDR Test,JPEG HDR,ISO 21496-1
+http://mha.cs.umn.edu/proj_events.shtml#crowd,UMN Dataset,"Resolution: 320x240, Codec: H.264/AVC, FPS: 30, Format: AVI, 11 videos",Crowd anomaly
+https://media.un.org,UN Assembly,Broadcast quality,Historical UN footage
+https://unext-demo.s3.amazonaws.com/jp_captions.m3u8,UNext Japanese,"HLS, H.264, 1080 p",JP captions sample
+https://demo.unified-streaming.com/k8s/features/stable/#!/demos,Unified Streaming Demos,"Resolution: Multiple, Codec: H.264/HEVC, FPS: Various, Format: DASH/HLS/Smooth",Professional streaming tests
+https://demo.unified-streaming.com/k8s/features/stable/video/bbb/bunny.ism/.m3u8,Unified BBB CMAF,"HLS, CMAF/H.264, 1080 p",Big Buck Bunny CMAF
+https://demo.unified-streaming.com/k8s/features/stable/video/bbb/bunny.ism/.mpd,Unified BBB HEVC,"DASH, CMAF, HEVC, 4 K",BBB CMAF HEVC
+https://demo.unified-streaming.com/k8s/features/stable/video/bbb/bunny.mp4/.m3u8,Unified BBB TS,"HLS, TS/H.264, 1080 p",Big Buck Bunny TS
+https://demo.unified-streaming.com/k8s/features/stable/video/svt/svt.ism/.mpd,Unified SVT HEVC,"DASH, HEVC, 4 K",SVT high‑bitrate
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8,Unified ToS CMAF,"HLS, CMAF/H.264, 1080 p",Tears of Steel CMAF
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.mpd,Unified ToS CMAF,"DASH, CMAF, AVC, 1080 p",Tears CMAF DASH
+https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.mp4/.m3u8,Unified ToS TS,"HLS, TS/H.264, 1080 p",Tears of Steel TS
+https://unity-vr.s3.amazonaws.com/cathedral360.mp4,Unity VR Cathedral,"MP4, H.264, 4096×2048",Unity cathedral VR
+https://unreal-vr.s3.amazonaws.com/ue4_360.mp4,Unreal Engine 360,"MP4, H.264, 4096×2048",UE4 VR scene
+https://unity.com/demos/urp-3d-sample,URP 3D Sample,Cross-platform optimized,Universal Render Pipeline
+Blackmagic samples,URSA 12K Sample,"12288×6480, 24fps",12K resolution BRAW
+http://iris.usc.edu/Vision-Users/OldUsers/bowu/DatasetWebpage/dataset.html,USC Pedestrian,"Resolution: 658x496, Codec: PPM images, FPS: 30, Format: Images, 3 sets",Pedestrian dataset
+http://cvrc.ece.utexas.edu/SDHA2010/Human_Interaction.html,UT-Interaction,"Resolution: 720x480, Codec: H.264/AVC, FPS: 30, Format: AVI, 6 classes",Human interaction
+https://personal.utdallas.edu/~kehtar/UTD-MHAD.html,UTD-MHAD Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: AVI, RGB-D-Inertial",Multimodal action
+http://cvrc.ece.utexas.edu/KinectDatasets/HOJ3D.html,UTKinect Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: AVI, RGB-D",Kinect action
+http://ultravideo.cs.tut.fi/dataset.html,UVG Dataset - HoneyBee,"Resolution: 3840x2160, Codec: Uncompressed, FPS: 120, Format: YUV, 600 frames",4K 120fps nature content
+https://ultravideo.tut.fi/8k360_hall.yuv,UVG 360 Hall,".yuv, 8192×4096",360° hall 8 K
+https://ultravideo.tut.fi/8k360_race.yuv,UVG 360 Race,".yuv, 8192×4096",360° race 8 K
+https://ultravideo.tut.fi/Beauty_3840x2160_120fps.yuv,UVG Beauty 4 K,".yuv, 4 K 120 fps",Beauty sequence
+https://ultravideo.tut.fi/HD_salvation/Beauty_3840x2160_HDR.yuv,UVG Beauty HDR,".yuv, 4:2:0 10‑bit, HDR",4 K Beauty HDR
+https://ultravideo.tut.fi/Beauty_4k_vp9.webm,UVG Beauty VP9,"WebM, VP9, 4 K",Beauty encoded VP9
+https://ultravideo.tut.fi/HD_salvation/Bosporus_3840x2160_HDR.yuv,UVG Bosporus HDR,".yuv, 4:2:0 10‑bit, HDR",4 K Bosporus HDR
+https://ultravideo.tut.fi/HoneyBee_3840x2160_60fps.yuv,UVG HoneyBee 4 K,".yuv, 4 K 60 fps",HoneyBee sequence
+https://ultravideo.tut.fi/HoneyBee_4k_av1.webm,UVG HoneyBee AV1,"WebM, AV1, 4 K",HoneyBee encoded AV1
+https://ultravideo.tut.fi/HD_salvation/HoneyBee_3840x2160_HDR.yuv,UVG HoneyBee HDR,".yuv, 4:2:0 10‑bit, HDR",4 K HoneyBee HDR
+https://ultravideo.tut.fi/HD_salvation/HoneyBee_HDR10.mp4,UVG HoneyBee PQ,"MP4, HEVC, HDR10, 4 K",HoneyBee PQ encoded
+https://ultravideo.tut.fi/Jockey_3840x2160_60fps.yuv,UVG Jockey 4 K,".yuv, 4 K 60 fps",Jockey sequence
+https://ultravideo.tut.fi/HD_salvation/Jockey_3840x2160_HDR.yuv,UVG Jockey HDR,".yuv, 4:2:0 10‑bit, HDR",4 K Jockey HDR
+https://ultravideo.tut.fi/Jockey_4k_hevc.mp4,UVG Jockey HEVC,"MP4, HEVC, 4 K",Jockey encoded HEVC
+https://github.com/bochinski/iou-tracker,V-IOU Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, Extended",Visual tracking IOU
+Epic Games launcher,Valley Demo,"4K, 60fps, Nanite",Nanite and Lumen showcase
+https://valve-vr.s3.amazonaws.com/portal360.mp4,Valve VR Portal,"MP4, H.264, 4096×2048",Portal 360° clip
+https://eric-xw.github.io/vatex-website/index.html,VATEX Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 41K videos",Multilingual captions
+https://sony-cinematography.com/testfootage/,VENICE X-OCN,"6K, S-Log3, X-OCN ST",16-bit RAW format
+https://liangbinxie.github.io/projects/vfhq/,VFHQ Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: Various, Format: MP4, 15K videos",Video faces
+VFR demos,VFR Test Set,Frame rate switch,24-120fps test
+https://www.robots.ox.ac.uk/~vgg/data/vgg_face2/,VGGFace2 Dataset,"Resolution: Multiple, Codec: JPEG images, FPS: N/A, Format: Images, 3.3M images",Face recognition
+https://viacom-vtt.s3.amazonaws.com/manifest.m3u8,Viacom VTT,"HLS, H.264, 1080 p",Viacom VOD w/ VTT
+https://viacom-demo-wv.s3.amazonaws.com/manifest.mpd,Viacom WV,"DASH, WV, AVC",Viacom WV
+https://v3.videezy.com/download/vids/beach_4k.mp4,Videezy Beach 4 K,"MP4, H.264, 4 K",Beach UHD
+https://v3.videezy.com/download/vids/clouds_4k.mp4,Videezy Clouds 4 K,"MP4, H.264, 4 K",Clouds UHD
+http://visionandlanguage.net/VIST/,Video Storytelling,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 105K clips",Narrative generation
+https://github.com/SwinTransformer/Video-Swin-Transformer,Video Swin Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, Kinetics",Transformer model data
+https://videojs-http-streaming.netlify.app/,Video.js Demo,HLS adaptive,Open source player test
+https://videojs.github.io/videojs-contrib-hls/,Video.js Test Streams,"Resolution: Multiple, Codec: H.264/VP9, FPS: Various, Format: HLS/DASH",Open source player tests
+https://github.com/pytorch/fairseq/tree/main/examples/MMPT,VideoCLIP Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, HowTo100M",Contrastive learning
+https://github.com/xudejing/video-question-answering,VideoQA Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 18K videos",Question answering
+https://phoenixlanding/videvo/surf_4k.mp4,Videvo Surf 4 K,"MP4, H.264, 4 K",Surf wave UHD
+https://phoenixlanding/videvo/timelapse_4k.mp4,Videvo Timelapse4K,"MP4, H.264, 4 K",City timelapse UHD
+https://github.com/tsenst/VIDF,VIDF Dataset,"Resolution: 3840x2160, Codec: H.264/AVC, FPS: 30, Format: MP4, 4K videos",Drone swarm videos
+https://xdshang.github.io/docs/vidor.html,VidOR Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 10K videos",Video object relations
+https://viki-demo.m3u8,Viki SoftSubs,"HLS, H.264, 720 p",Viki soft‑subtitles
+http://toflow.csail.mit.edu/,Vimeo-90K Dataset,"Resolution: 448x256, Codec: H.264/AVC, FPS: 24-30, Format: MP4, 90,000 clips",Video enhancement tests
+https://vimeo8k.s3.amazonaws.com/timelapse8k.mp4,Vimeo 8 K Time,"MP4, H.265, 7680×4320",8 K timelapse
+https://vimeo-demo-cenc.s3.amazonaws.com/manifest.mpd,Vimeo CENC,"DASH, CENC, AVC",Vimeo CENC demo
+https://vimeo-dv-demo.s3.amazonaws.com/manifest.mpd,Vimeo Dolby Vision,"DASH, Dolby Vision, 4 K",Vimeo DV sample
+https://vimeo-hdr10-demo.s3.amazonaws.com/manifest.mpd,Vimeo HDR10,"DASH, HDR10/HEVC, 4 K",Vimeo HDR10 sample
+https://vimeo-vertical-demo.s3.amazonaws.com/manifest.mpd,Vimeo Weird Ratio,"DASH, AVC, 1080×1920",9:16 vertical
+https://github.com/tsujuifu/pytorch_violet,VIOLET Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 15M videos",Video-language model
+https://github.com/jimmy646/violin,VIOLIN Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 15K videos",Video-language inference
+https://playing-for-benchmarks.org/overview/,VIPER Dataset,"Resolution: 1920x1080, Codec: PNG sequences, FPS: 30, Format: Images, 250K frames",Synthetic driving
+https://viratdata.org/,VIRAT Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, 8.5 hours",Surveillance video tests
+https://europe.naverlabs.com/research/computer-vision/proxy-virtual-worlds-vkitti-1/,Virtual KITTI,"Resolution: 1242x375, Codec: PNG sequences, FPS: 10, Format: Images, 50 videos",Synthetic KITTI
+https://virtualtour8k.s3.amazonaws.com/360_8k.mp4,VirtualTour 360 8 K,"MP4, H.265, 8192×4096",360° 8 K demo
+http://aiskyeye.com/,VisDrone Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 288 videos",Drone-captured video
+https://streams.videolan.org/streams/subs/manifest.m3u8,VLC Test Subs,"MP4, H.264, 720 p, VTT+608",Multiple tracks sample
+https://www.votchallenge.net/,VOT Challenge,"Resolution: Multiple, Codec: Various, FPS: 30, Format: MP4/Images",Visual object tracking
+https://www.votchallenge.net/vot2016/,VOT-TIR Dataset,"Resolution: Multiple, Codec: Various, FPS: 30, Format: AVI, 25 videos",Thermal tracking
+https://www.robots.ox.ac.uk/~vgg/data/voxceleb/vox2.html,VoxCeleb2 Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 25, Format: MP4, 1M utterances",Speaker recognition
+https://github.com/webmproject/vp8-test-vectors,VP8 Comprehensive 002,"320×240, 29.97fps, 67.71kb/s",VP8 feature coverage test
+https://www.webmproject.org/vp9/levels/,VP9 Level 6.2,"8192×4352, 480Mb/s",Maximum complexity VP9 test
+https://www.its.bldrdoc.gov/vqeg/projects/3dtv/3dtv.aspx,VQEG 3DTV,"Resolution: 1920x1080x2, Codec: H.264/MVC, FPS: 24, Format: MP4, 3D",Stereoscopic test content
+https://www.its.bldrdoc.gov/vqeg/projects/frtv-phase-i/frtv-phase-i.aspx,VQEG FRTV Phase I,"Resolution: 720x576, Codec: MPEG-2, FPS: 25, Format: MPG, 625-line",Full reference TV tests
+https://www.its.bldrdoc.gov/vqeg/projects/frtv-phase-ii/frtv-phase-ii.aspx,VQEG FRTV Phase II,"Resolution: 720x576, Codec: H.264/AVC, FPS: 25, Format: MP4, 10 seconds",Enhanced TV quality tests
+https://www.its.bldrdoc.gov/vqeg/projects/hdtv/hdtv.aspx,VQEG HD Phase I,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 25/30, Format: MP4, 10 seconds",HD quality assessment
+https://www.its.bldrdoc.gov/vqeg/downloads.aspx,VQEG HD1 - CrowdRun,"Resolution: 1920x1080, Codec: Uncompressed, FPS: 50, Format: YUV, 10-bit, 500 frames",High motion sports content
+https://www.its.bldrdoc.gov/vqeg/projects/uhd/uhd.aspx,VQEG UHD,"Resolution: 3840x2160, Codec: HEVC/H.265, FPS: 50/60, Format: MP4, 10-bit",Ultra HD test sequences
+https://vqeg.org/music/concert_720p.yuv,VQEG Concert,".yuv, 1280×720",720 p concert clip
+https://vqeg.org/sports/football_hd.yuv,VQEG Football,".yuv, 1920×1080",1080 p sports
+https://vqeg.org/sports/racecars_720p.yuv,VQEG RaceCars,".yuv, 1280×720",720 p racing
+https://vqeg.org/action/skateboard_720p.yuv,VQEG Skateboard,".yuv, 1280×720",720 p skateboard
+https://vqeg.org/sports/tennis_hd.yuv,VQEG Tennis,".yuv, 1920×1080",1080 p tennis
+VR platforms,VR180 Test,5.7K per eye,Stereoscopic 180
+https://sites.google.com/site/vsummsite/home,VSUMM Dataset,"Resolution: 352x240, Codec: Various, FPS: 30, Format: AVI, 50 videos",Video summarization
+https://jvet.hhi.fraunhofer.de/,VVC Class B (1080p),"1920×1080, 24/50/60fps, 8-bit","MarketPlace, RitualDance, Cactus, BasketballDrive, BQTerrace"
+http://ivc.uwaterloo.ca/database/WaterlooIVC_4KUHD.html,Waterloo IVC 4K Database,"Resolution: 3840x2160, Codec: Uncompressed, FPS: 24-60, Format: YUV, 10-bit",4K pristine content
+http://ivc.uwaterloo.ca/database/WaterlooSQoE.html,Waterloo Streaming QoE,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 24-30, Format: MP4, Stalling",Streaming quality tests
+https://waymo.com/open/,Waymo Open Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 10, Format: TFRecord",Self-driving car data
+https://www.webmproject.org/vp9/resources/,WebM Project - Glass,"Resolution: 1920x1080, Codec: VP9, FPS: 30, Format: WebM, 2-pass VBR",VP9 test content
+WebM project samples,WebM VP9 Test,"1080p, 30fps","VP9 video, Opus audio"
+https://m-bain.github.io/webvid-dataset/,WebVid Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: Various, Format: MP4, 10M videos",Web video dataset
+WHO multimedia,WHO Health,Multi-language,Public health content
+http://www.cbsr.ia.ac.cn/users/sfzhang/WiderPerson/,WiderPerson Dataset,"Resolution: Multiple, Codec: JPEG images, FPS: N/A, Format: Images, 13K images",Dense pedestrians
+https://www.wilddash.cc/,WildDash Dataset,"Resolution: 1920x1080, Codec: JPEG images, FPS: N/A, Format: Images, 4K frames",Diverse driving
+http://www.wildlifedatasets.com/,WILDLIFE Dataset,"Resolution: 1920x1080, Codec: H.264/AVC, FPS: 30, Format: MP4, Infrared",Animal behavior tests
+https://www.epfl.ch/labs/cvlab/data/data-wildtrack/,WILDTRACK Seven-Camera HD Dataset,"1920×1080, 60fps, 400 annotated frames, ~56,000 bounding boxes",Multi-camera pedestrian detection/tracking with 7 synchronized views
+https://github.com/valeoai/WoodScape,WoodScape Dataset,"Resolution: 1280x966, Codec: PNG sequences, FPS: 10, Format: Images, 10K images",Fisheye cameras
+https://www.ee.cuhk.edu.hk/~xgwang/expo.html,WorldExpo’10,"Resolution: 720x576, Codec: JPEG sequences, FPS: 1, Format: Images, 3.9K frames",Crowd counting
+Wowza test players,Wowza LL-HLS,2-3 second latency,Low latency HLS test
+rtsp://807e9439d5ca.entrypoint.cloud.wowza.com:1935/app-rC94792j/068b9c9a_stream2,Wowza RTSP Test,"720p, 30fps, H.264",Real-time streaming protocol test
+https://www.wowza.com/html/resources.html,Wowza Test Players,"Resolution: Multiple, Codec: H.264/HEVC, FPS: Various, Format: HLS/DASH, WebRTC",Streaming server tests
+https://wowzaec2demo.streamlock.net/vod/smil:BigBuckBunny.smil/playlist.m3u8,Wowza Adaptive,"HLS, H.264, 480‑1080 p",Wowza multirate
+https://wowzaec2demo.streamlock.net/vod/mp4:BigBuckBunny_115k.mov/playlist.m3u8,Wowza MOV,"HLS, H.264, 360 p",Wowza 360 p MOV
+National Archives,WWII Combat,16mm digitized,Military footage
+https://wowzaprodhd19.secure.footprint.net/live/harbor/playlist.m3u8,WX Cam Harbor,"HLS, H.264, 1080 p, live",Harbor weather cam
+https://www.x264.nl/x264/test_sequences/,x264 Test Clips,"Resolution: Multiple, Codec: H.264/AVC, FPS: Various, Format: MP4, All profiles",H.264 encoder tests
+https://x265.org/hevc-video-files/,x265 Test Clips,"Resolution: Multiple, Codec: HEVC/H.265, FPS: Various, Format: MP4, Main10",HEVC encoder tests
+https://github.com/facebookresearch/SlowFast,X3D Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, Kinetics",Efficient video model
+360Rumors samples,X4 8K 360,"8K, 30fps, .insv format",360-degree 8K capture
+https://media.xiph.org/video/derf/,Xiph.org - Derf Collection,"Various resolutions, Codecs: Theora/VP8/VP9, FPS: Various, Formats: OGV/WebM",Comprehensive test suite
+https://media.xiph.org/video/derf/y4m/big_buck_bunny_4k.y4m,Xiph BBB 4 K Y4M,".y4m, 4:2:0 8‑bit",BBB raw 4 K
+https://media.xiph.org/video/derf/y4m/cosmos_laundromat_4k.y4m,Xiph Cosmos 4 K Y4M,".y4m, 4:2:0 8‑bit",Cosmos raw 4 K
+https://media.xiph.org/video/derf/y4m/elephants_dream_4k.y4m,Xiph ED 4 K Y4M,".y4m, 4:2:0 8‑bit, 3840×2160",Elephants Dream Y4M
+https://media.xiph.org/video/derf/y4m/sintel_4k.y4m,Xiph Sintel 4 K Y4M,".y4m, 4:2:0 8‑bit",Sintel raw 4 K
+https://media.xiph.org/video/derf/y4m/tears_of_steel_4k.y4m,Xiph Tears 4 K Y4M,".y4m, 4:2:0 8‑bit, 3840×2160",Raw YUV ToS 4 K
+http://xviewdataset.org/,xView Dataset,"Resolution: Multiple, Codec: JPEG images, FPS: N/A, Format: Images, 1M objects",Aerial imagery
+https://rse-lab.cs.washington.edu/projects/posecnn/,YCB Video Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: AVI, RGB-D",Object pose
+https://multimediacommons.wordpress.com/yfcc100m-core-dataset/,YFCC100M Dataset,"Resolution: Multiple, Codec: Various, FPS: Various, Format: Multiple, 100M items",Large-scale multimedia
+http://youcook2.eecs.umich.edu/,YouCook2 Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 2K videos",Cooking video dataset
+https://media.withyoutube.com/,YouTube UGC Dataset,"Resolution: Various, Codec: H.264/VP9, FPS: Various, Format: MP4/WebM, Real-world",User-generated content
+https://research.google.com/youtube8m/,YouTube-8M Dataset,"Resolution: Multiple, Codec: H.264/VP9, FPS: Various, Format: MP4, ML training",Large-scale video set
+https://research.google.com/youtube-bb/,YouTube-BB Dataset,"Resolution: Multiple, Codec: H.264/VP9, FPS: Various, Format: MP4, 380K videos",Bounding boxes dataset
+https://youtube-vos.org/,YouTube-VOS Dataset,"Resolution: Multiple, Codec: H.264/AVC, FPS: 30, Format: MP4, 4K videos",Video object segmentation
+https://yt3.cc/8k60.mp4,YouTube 8 K 60 fps,"MP4, VP9, 7680×4320 60",8 K 60 fps sample
+https://yt3.cc/test/yt_subs.m3u8,YouTube Captions,"HLS, H.264, 720 p, CC",YouTube sample w/ CC
+Yamaha AVR,YPAO Tones,Multi-channel,Room correction
+YouTube Live,YT Gaming 4K,"3840×2160, 60fps",4K streaming test
+ZDF technical resources,ZDF UHD Test,"3840×2160, 50fps",Ultra HD test loop
+https://github.com/vivekhsridhar/tracktor,Zebrafish Dataset,"Resolution: 640x480, Codec: H.264/AVC, FPS: 30, Format: AVI, 20 videos",Fish behavior
+https://zee5-demo.imsc/manifest.mpd,Zee5 IMSC,"DASH, AVC, 720 p",Zee5 IMSC demo
+Test repositories,Zone Plate,Circular patterns,Resolution test
