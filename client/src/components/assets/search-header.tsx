@@ -26,7 +26,7 @@ export function SearchHeader({
   const handleKeyDown = useCallback((e: React.KeyboardEvent) => {
     if ((e.metaKey || e.ctrlKey) && e.key === 'k') {
       e.preventDefault();
-      e.currentTarget.focus();
+      (e.currentTarget as HTMLInputElement).focus();
     }
   }, []);
 

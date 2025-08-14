@@ -33,12 +33,33 @@ interface AppSidebarProps {
   className?: string;
 }
 
+interface NavigationLinkItem {
+  title: string;
+  icon: any;
+  url: string;
+  count?: number;
+  isActive?: boolean;
+}
+
+interface NavigationClickItem {
+  title: string;
+  icon: any;
+  count: number;
+  onClick: () => void;
+  isActive: boolean;
+}
+
+interface NavigationGroup {
+  title: string;
+  items: (NavigationLinkItem | NavigationClickItem)[];
+}
+
 export function AppSidebar({ className }: AppSidebarProps) {
   const [location] = useLocation();
   const { facetCounts, filters, updateFilter } = useAssets();
   const { toggleArrayFilter } = useFilters();
 
-  const navigationItems = [
+  const navigationItems: NavigationGroup[] = [
     {
       title: "Browse",
       items: [
@@ -187,53 +208,57 @@ export function AppSidebar({ className }: AppSidebarProps) {
             </SidebarGroupLabel>
             <SidebarGroupContent>
               <SidebarMenu>
-                {group.items.map((item) => (
-                  <SidebarMenuItem key={item.title}>
-                    {item.url ? (
-                      <SidebarMenuButton
-                        asChild
-                        className={cn(
-                          "flex items-center px-3 py-2 text-sm rounded-md transition-colors",
-                          item.isActive && "bg-accent text-accent-foreground font-medium"
-                        )}
-                      >
-                        <Link href={item.url}>
+                {group.items.map((item) => {
+                  const isLinkItem = 'url' in item;
+                  const clickItem = item as NavigationClickItem;
+                  const linkItem = item as NavigationLinkItem;
+                  
+                  return (
+                    <SidebarMenuItem key={item.title}>
+                      {isLinkItem ? (
+                        <SidebarMenuButton
+                          asChild
+                          className={cn(
+                            "flex items-center px-3 py-2 text-sm rounded-md transition-colors",
+                            linkItem.isActive && "bg-accent text-accent-foreground font-medium"
+                          )}
+                        >
+                          <Link href={linkItem.url}>
+                            {typeof item.icon === 'function' ? (
+                              <item.icon />
+                            ) : (
+                              <item.icon className="w-4 h-4 mr-3" />
+                            )}
+                            {item.title}
+                            {linkItem.count !== undefined && (
+                              <span className="ml-auto text-xs bg-muted text-muted-foreground px-2 py-0.5 rounded-full">
+                                {linkItem.count}
+                              </span>
+                            )}
+                          </Link>
+                        </SidebarMenuButton>
+                      ) : (
+                        <SidebarMenuButton
+                          onClick={clickItem.onClick}
+                          className={cn(
+                            "flex items-center w-full px-3 py-2 text-sm rounded-md hover:bg-accent text-left transition-colors",
+                            clickItem.isActive && "bg-accent text-accent-foreground"
+                          )}
+                        >
                           {typeof item.icon === 'function' ? (
                             <item.icon />
                           ) : (
                             <item.icon className="w-4 h-4 mr-3" />
                           )}
                           {item.title}
-                          {item.count !== undefined && (
-                            <span className="ml-auto text-xs bg-muted text-muted-foreground px-2 py-0.5 rounded-full">
-                              {item.count}
-                            </span>
-                          )}
-                        </Link>
-                      </SidebarMenuButton>
-                    ) : (
-                      <SidebarMenuButton
-                        onClick={item.onClick}
-                        className={cn(
-                          "flex items-center w-full px-3 py-2 text-sm rounded-md hover:bg-accent text-left transition-colors",
-                          item.isActive && "bg-accent text-accent-foreground"
-                        )}
-                      >
-                        {typeof item.icon === 'function' ? (
-                          <item.icon />
-                        ) : (
-                          <item.icon className="w-4 h-4 mr-3" />
-                        )}
-                        {item.title}
-                        {item.count !== undefined && (
                           <span className="ml-auto text-xs text-muted-foreground">
-                            {item.count}
+                            {clickItem.count}
                           </span>
-                        )}
-                      </SidebarMenuButton>
-                    )}
-                  </SidebarMenuItem>
-                ))}
+                        </SidebarMenuButton>
+                      )}
+                    </SidebarMenuItem>
+                  );
+                })}
               </SidebarMenu>
             </SidebarGroupContent>
           </SidebarGroup>

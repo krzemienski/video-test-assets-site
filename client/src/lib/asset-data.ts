@@ -1,7 +1,7 @@
 import { Asset, FacetCounts, FilterState, Protocol, Codec, Hdr, Container } from '@/types/asset';
 import assetsData from '@/data/assets.json';
 
-export const assets: Asset[] = assetsData;
+export const assets: Asset[] = assetsData as Asset[];
 
 export function calculateFacetCounts(filteredAssets: Asset[]): FacetCounts {
   const counts: FacetCounts = {

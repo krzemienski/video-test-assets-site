@@ -130,7 +130,6 @@ export function AssetTable({ assets, onAssetClick }: AssetTableProps) {
               <Checkbox
                 checked={selectedAssets.size === assets.length && assets.length > 0}
                 onCheckedChange={toggleAllSelection}
-                indeterminate={selectedAssets.size > 0 && selectedAssets.size < assets.length}
               />
             </th>
             <th className="px-4 py-3 text-sm font-medium text-muted-foreground min-w-0">
