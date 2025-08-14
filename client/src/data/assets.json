@@ -1,0 +1,272 @@
+[
+  {
+    "id": "1",
+    "url": "https://download.opencontent.netflix.com/SolLevante/imf/SolLevante_IMF_DolbyVision_PQP3D65_UHD_24fps/SolLevante_IMF_PQP3D65_UHD.mxf",
+    "host": "download.opencontent.netflix.com",
+    "scheme": "https",
+    "category": "Netflix Open Content - Sol Levante",
+    "protocol": ["other"],
+    "container": "mxf",
+    "codec": ["hevc"],
+    "resolution": {
+      "width": 3840,
+      "height": 2160,
+      "label": "4K"
+    },
+    "hdr": "dovi",
+    "notes": "IMF package with Dolby Vision metadata",
+    "features": ["imf", "dolby-vision", "uhd"],
+    "rawData": {
+      "category": "Netflix Open Content",
+      "formatProtocol": "IMF/MXF",
+      "notes": "Sol Levante - Dolby Vision UHD 24fps"
+    }
+  },
+  {
+    "id": "2",
+    "url": "ftp://ftp.hhi.fraunhofer.de/test-sequences/UHD-4K/BodeMuseum_3840x2160_60fps_8bit_420_HLG.yuv",
+    "host": "ftp.hhi.fraunhofer.de",
+    "scheme": "ftp",
+    "category": "Fraunhofer HHI - BodeMuseum HDR",
+    "protocol": ["file"],
+    "container": "yuv",
+    "codec": ["other"],
+    "resolution": {
+      "width": 3840,
+      "height": 2160,
+      "label": "4K"
+    },
+    "hdr": "hlg",
+    "notes": "Raw YUV test sequence with HLG tone mapping",
+    "features": ["raw", "hlg", "60fps"],
+    "rawData": {
+      "category": "Fraunhofer HHI Test Sequences",
+      "formatProtocol": "Raw YUV",
+      "notes": "UHD 4K 60fps HLG test sequence"
+    }
+  },
+  {
+    "id": "3",
+    "url": "https://devstreaming-cdn.apple.com/videos/streaming/examples/bipbop_16x9/bipbop_16x9_variant.m3u8",
+    "host": "devstreaming-cdn.apple.com",
+    "scheme": "https",
+    "category": "Apple Dev - HLS Bipbop 16:9",
+    "protocol": ["hls"],
+    "container": "ts",
+    "codec": ["avc"],
+    "resolution": {
+      "label": "Multi-res"
+    },
+    "hdr": "sdr",
+    "notes": "Basic HLS test stream with multiple renditions",
+    "features": ["adaptive", "multi-bitrate"],
+    "rawData": {
+      "category": "Apple Developer Samples",
+      "formatProtocol": "HLS",
+      "notes": "Bipbop 16:9 variant playlist"
+    }
+  },
+  {
+    "id": "4",
+    "url": "https://media.xiph.org/video/derf/y4m/tears_of_steel_4K.y4m",
+    "host": "media.xiph.org",
+    "scheme": "https",
+    "category": "Blender Studio - Tears of Steel 4K",
+    "protocol": ["file"],
+    "container": "other",
+    "codec": ["other"],
+    "resolution": {
+      "width": 4096,
+      "height": 1744,
+      "label": "4K"
+    },
+    "hdr": "sdr",
+    "notes": "Blender open movie project test sequence",
+    "features": ["open-source", "cinematic"],
+    "rawData": {
+      "category": "Xiph.org Test Media",
+      "formatProtocol": "Y4M",
+      "notes": "Tears of Steel - 4K version"
+    }
+  },
+  {
+    "id": "5",
+    "url": "https://downloads.bbc.co.uk/rd/testcards/2160p50_hlg_testcard_cards.mov",
+    "host": "downloads.bbc.co.uk",
+    "scheme": "https",
+    "category": "BBC R&D - UHD Testcard HLG",
+    "protocol": ["file"],
+    "container": "mov",
+    "codec": ["hevc"],
+    "resolution": {
+      "width": 3840,
+      "height": 2160,
+      "label": "4K"
+    },
+    "hdr": "hlg",
+    "notes": "BBC test card with HLG color space",
+    "features": ["testcard", "hlg", "50fps"],
+    "rawData": {
+      "category": "BBC R&D Test Materials",
+      "formatProtocol": "MOV/HEVC",
+      "notes": "2160p50 HLG test card"
+    }
+  },
+  {
+    "id": "6",
+    "url": "https://dash.akamaized.net/akamai/bbb_30fps/bbb_30fps.mpd",
+    "host": "dash.akamaized.net",
+    "scheme": "https",
+    "category": "Akamai - Big Buck Bunny DASH",
+    "protocol": ["dash"],
+    "container": "mp4",
+    "codec": ["avc"],
+    "resolution": {
+      "label": "Multi-res"
+    },
+    "hdr": "sdr",
+    "notes": "DASH adaptive streaming test content",
+    "features": ["dash", "adaptive", "30fps"],
+    "rawData": {
+      "category": "Akamai Test Streams",
+      "formatProtocol": "DASH",
+      "notes": "Big Buck Bunny 30fps DASH manifest"
+    }
+  },
+  {
+    "id": "7",
+    "url": "https://storage.googleapis.com/gtv-videos-bucket/sample/TearsOfSteel.mp4",
+    "host": "storage.googleapis.com",
+    "scheme": "https",
+    "category": "Google - Tears of Steel Progressive",
+    "protocol": ["file"],
+    "container": "mp4",
+    "codec": ["avc"],
+    "resolution": {
+      "width": 1920,
+      "height": 1080,
+      "label": "1080p"
+    },
+    "hdr": "sdr",
+    "notes": "Progressive MP4 download",
+    "features": ["progressive", "1080p"],
+    "rawData": {
+      "category": "Google Test Videos",
+      "formatProtocol": "Progressive MP4",
+      "notes": "Tears of Steel - 1080p MP4"
+    }
+  },
+  {
+    "id": "8",
+    "url": "https://bitmovin-a.akamaihd.net/content/sintel/sintel.mpd",
+    "host": "bitmovin-a.akamaihd.net",
+    "scheme": "https",
+    "category": "Bitmovin - Sintel DASH",
+    "protocol": ["dash"],
+    "container": "mp4",
+    "codec": ["avc"],
+    "resolution": {
+      "label": "Multi-res"
+    },
+    "hdr": "sdr",
+    "notes": "DASH test stream with multiple renditions",
+    "features": ["dash", "adaptive", "multiple-audio"],
+    "rawData": {
+      "category": "Bitmovin Test Content",
+      "formatProtocol": "DASH",
+      "notes": "Sintel DASH manifest"
+    }
+  },
+  {
+    "id": "9",
+    "url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel-avc1-1000k.mp4/.m3u8",
+    "host": "demo.unified-streaming.com",
+    "scheme": "https",
+    "category": "Unified Streaming - Tears HLS",
+    "protocol": ["hls"],
+    "container": "mp4",
+    "codec": ["avc"],
+    "resolution": {
+      "width": 1920,
+      "height": 800,
+      "label": "1080p"
+    },
+    "hdr": "sdr",
+    "notes": "HLS stream with fMP4 segments",
+    "features": ["hls", "fmp4", "1000kbps"],
+    "rawData": {
+      "category": "Unified Streaming Demo",
+      "formatProtocol": "HLS",
+      "notes": "Tears of Steel HLS - AVC1 1000k"
+    }
+  },
+  {
+    "id": "10",
+    "url": "https://4kmedia.org/lg-4k-demo-2/lg-4k-demo-2-hevc-2160p60.mp4",
+    "host": "4kmedia.org",
+    "scheme": "https",
+    "category": "LG Demo - 4K HEVC 60fps",
+    "protocol": ["file"],
+    "container": "mp4",
+    "codec": ["hevc"],
+    "resolution": {
+      "width": 3840,
+      "height": 2160,
+      "label": "4K"
+    },
+    "hdr": "sdr",
+    "notes": "4K HEVC test content at 60fps",
+    "features": ["4k", "hevc", "60fps"],
+    "rawData": {
+      "category": "4K Media Samples",
+      "formatProtocol": "Progressive MP4",
+      "notes": "LG 4K Demo - HEVC 2160p60"
+    }
+  },
+  {
+    "id": "11",
+    "url": "https://test-videos.co.uk/vids/mp4/mp4/SampleVideo_1280x720_1mb_mp4.mp4",
+    "host": "test-videos.co.uk",
+    "scheme": "https",
+    "category": "Sample Video - 720p H.264",
+    "protocol": ["file"],
+    "container": "mp4",
+    "codec": ["avc"],
+    "resolution": {
+      "width": 1280,
+      "height": 720,
+      "label": "720p"
+    },
+    "hdr": "sdr",
+    "notes": "Basic 720p test video",
+    "features": ["720p", "1mb", "basic-test"],
+    "rawData": {
+      "category": "Test Videos Library",
+      "formatProtocol": "Progressive MP4",
+      "notes": "Sample Video 720p 1MB"
+    }
+  },
+  {
+    "id": "12",
+    "url": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4",
+    "host": "commondatastorage.googleapis.com",
+    "scheme": "https",
+    "category": "Blender - Big Buck Bunny",
+    "protocol": ["file"],
+    "container": "mp4",
+    "codec": ["avc"],
+    "resolution": {
+      "width": 1920,
+      "height": 1080,
+      "label": "1080p"
+    },
+    "hdr": "sdr",
+    "notes": "Classic test video from Blender Foundation",
+    "features": ["open-source", "1080p", "classic"],
+    "rawData": {
+      "category": "Blender Open Movies",
+      "formatProtocol": "Progressive MP4",
+      "notes": "Big Buck Bunny - 1080p"
+    }
+  }
+]
