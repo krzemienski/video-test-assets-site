@@ -6,6 +6,8 @@ import { Badge } from "@/components/ui/badge";
 import { useToast } from "@/hooks/use-toast";
 import { Asset } from "@/types/asset";
 import { protocolColors, codecColors, hdrColors, resolutionColors } from "@/lib/asset-data";
+import { QualityScore } from "@/components/quality/quality-score";
+import { VideoPlayer } from "@/components/video/video-player";
 
 interface AssetTableProps {
   assets: Asset[];
@@ -150,7 +152,7 @@ export function AssetTable({ assets, onAssetClick }: AssetTableProps) {
             <th className="px-4 py-3 text-sm font-medium text-muted-foreground">
               <SortHeader field="host">Host</SortHeader>
             </th>
-            <th className="px-4 py-3 text-sm font-medium text-muted-foreground w-24">Actions</th>
+            <th className="px-4 py-3 text-sm font-medium text-muted-foreground w-32">Quality & Actions</th>
           </tr>
         </thead>
         <tbody className="divide-y divide-border">
@@ -226,6 +228,8 @@ export function AssetTable({ assets, onAssetClick }: AssetTableProps) {
               </td>
               <td className="px-4 py-4">
                 <div className="flex items-center space-x-2">
+                  <QualityScore assetId={asset.id} compact />
+                  <VideoPlayer asset={asset} />
                   <Button
                     variant="ghost"
                     size="icon"

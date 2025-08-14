@@ -6,6 +6,9 @@ import { ScrollArea } from "@/components/ui/scroll-area";
 import { useToast } from "@/hooks/use-toast";
 import { Asset } from "@/types/asset";
 import { protocolColors, codecColors, hdrColors, resolutionColors } from "@/lib/asset-data";
+import { VideoPlayer } from "@/components/video/video-player";
+import { QualityScore } from "@/components/quality/quality-score";
+import { AssetRecommendations } from "@/components/recommendations/asset-recommendations";
 
 interface AssetDetailDrawerProps {
   asset: Asset | null;
@@ -287,6 +290,31 @@ export function AssetDetailDrawer({ asset, isOpen, onClose }: AssetDetailDrawerP
                     <span className="text-muted-foreground">Notes:</span> {asset.rawData.notes}
                   </div>
                 </div>
+              </div>
+
+              {/* Video Preview */}
+              <div>
+                <h3 className="font-medium mb-3">Video Preview</h3>
+                <VideoPlayer asset={asset} />
+              </div>
+
+              {/* Quality Score */}
+              <div>
+                <h3 className="font-medium mb-3">Quality Assessment</h3>
+                <QualityScore assetId={asset.id} />
+              </div>
+
+              {/* Recommendations */}
+              <div>
+                <h3 className="font-medium mb-3">Similar & Related Assets</h3>
+                <AssetRecommendations 
+                  assetId={asset.id} 
+                  onAssetSelect={(assetId) => {
+                    // Find asset and update drawer
+                    const newAsset = {} as Asset; // This would come from the assets context
+                    console.log('Navigate to asset:', assetId);
+                  }}
+                />
               </div>
 
               {/* Features */}
